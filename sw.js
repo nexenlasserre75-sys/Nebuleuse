@@ -7,5 +7,5 @@ self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return; // GitHub API calls go straight to the network
   // network first so updates arrive, cache as fallback when offline
-  e.respondWith(fetch(e.request).then(r => { const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); return r; }).catch(() => caches.match(e.request).then(r => r || caches.match('index.html'))));
+  e.respondWith(fetch(e.request).then(r => { if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); return r; } return caches.match(e.request).then(c => c || r); }).catch(() => caches.match(e.request).then(r => r || caches.match('index.html'))));
 });
