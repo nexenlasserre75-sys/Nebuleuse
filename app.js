@@ -203,6 +203,10 @@ async function sync(manual) {
           const sent = n.content;
           const r = await gh('PUT', '/contents/' + encPath(rp), {message: 'mind : ' + (n.sha ? 'modifie ' : 'crée ') + n.path, content: b64enc(sent), branch: cfg.branch, ...(n.sha ? {sha: n.sha} : {})});
           n.sha = r.content.sha; if (n.content === sent) n.dirty = false;
+          // the note was renamed, moved or deleted while this upload was in flight: clean up the file just written
+          const cur = notes.get(n.path);
+          if (!cur) notes.set(n.path, {path: n.path, content: sent, sha: r.content.sha, dirty: true, deleted: true, mtime: Date.now()});
+          else if (cur !== n && !cur.sha) cur.sha = r.content.sha;
         }
       } catch (e) {
         if (e.status === 409 || e.status === 422 || (e.status === 404 && n.deleted)) {
