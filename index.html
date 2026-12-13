@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Nébuleuse</title>
+<meta name="description" content="Ton coffre de notes en univers 3D, relié à Claude.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#05060f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Nébuleuse">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+<canvas id="space" aria-label="Univers des notes"></canvas>
+
+<div id="app">
+  <nav class="ribbon" aria-label="Barre d'outils">
+    <button class="rb" data-cmd="explorer" title="Explorateur de fichiers" data-ic="files"></button>
+    <button class="rb" data-cmd="search" title="Rechercher" data-ic="search"></button>
+    <button class="rb" data-cmd="universe" title="Univers" data-ic="orbit"></button>
+    <button class="rb" data-cmd="daily" title="Note du jour" data-ic="calendar"></button>
+    <button class="rb" data-cmd="new" title="Nouvelle note" data-ic="filePlus"></button>
+    <button class="rb" data-cmd="palette" title="Palette de commandes" data-ic="command"></button>
+    <span class="rb-gap"></span>
+    <button class="rb sync" id="syncBtn" data-cmd="sync" title="Synchroniser" data-ic="cloud"></button>
+    <button class="rb" data-cmd="settings" title="Réglages" data-ic="gear"></button>
+  </nav>
+
+  <aside class="side" id="side" hidden>
+    <div class="side-tabs" role="tablist">
+      <button class="st" data-stab="files" title="Fichiers" data-ic="folder"></button>
+      <button class="st" data-stab="search" title="Recherche" data-ic="search"></button>
+      <button class="st" data-stab="tags" title="Tags" data-ic="tag"></button>
+      <span class="grow"></span>
+      <button class="st" data-cmd="closeSide" title="Fermer" data-ic="panelLeft"></button>
+    </div>
+    <div class="side-actions" id="sideActions">
+      <button class="sa" data-cmd="new" title="Nouvelle note" data-ic="filePlus"></button>
+      <button class="sa" data-cmd="newFolder" title="Nouveau dossier" data-ic="folderPlus"></button>
+      <button class="sa" data-cmd="sort" title="Changer le tri" data-ic="sort"></button>
+      <button class="sa" data-cmd="collapse" title="Tout replier" data-ic="collapse"></button>
+    </div>
+    <div class="side-search" id="sideSearch" hidden><input id="sq" type="search" placeholder="Rechercher dans le coffre…" autocomplete="off" spellcheck="false"></div>
+    <div class="side-body" id="sideBody"></div>
+    <div class="vault-name"><span data-ic="vault"></span><span id="vaultName">Mon coffre</span></div>
+  </aside>
+
+  <section class="hud" id="hud">
+    <div class="hud-top">
+      <div class="brand"><b>Nébuleuse</b><span id="stats">—</span></div>
+      <label class="filter"><span data-ic="search"></span><input id="gfilter" type="search" placeholder="Filtrer l'univers…" autocomplete="off" spellcheck="false"></label>
+    </div>
+    <div class="hud-ctrl">
+      <button class="hc" data-cmd="zoomIn" title="Zoomer" data-ic="plus"></button>
+      <button class="hc" data-cmd="zoomOut" title="Dézoomer" data-ic="minus"></button>
+      <button class="hc" data-cmd="recenter" title="Recentrer" data-ic="target"></button>
+      <button class="hc" id="spinBtn" data-cmd="spin" title="Rotation automatique" data-ic="rotate"></button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="hint" id="hint">Glisse pour tourner · pince pour zoomer · touche une étoile</div>
+  </section>
+
+  <div class="preview" id="preview" hidden></div>
+
+  <main class="note" id="note" hidden>
+    <header class="nh">
+      <button class="nb" data-cmd="closeNote" title="Retour à l'univers" data-ic="back"></button>
+      <div class="crumbs" id="crumbs"></div>
+      <button class="nb" id="modeBtn" data-cmd="mode" title="Lecture / édition" data-ic="book"></button>
+      <button class="nb" id="moreBtn" data-cmd="more" title="Plus d'options" data-ic="more"></button>
+    </header>
+    <div class="scroller" id="scroller">
+      <article class="page" id="page">
+        <input id="ntitle" class="inline-title" spellcheck="false" autocomplete="off" aria-label="Titre de la note">
+        <div id="props" class="props"></div>
+        <textarea id="ed" class="editor" spellcheck="true" placeholder="Commence à écrire…  [[ pour lier une note, # pour un tag"></textarea>
+        <div id="pv" class="preview-md" hidden></div>
+        <div id="sugg" class="sugg" hidden></div>
+        <section class="backlinks" id="backlinks"></section>
+      </article>
+    </div>
+    <footer class="status" id="status"></footer>
+  </main>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="modal" id="modal" hidden>
+    <div class="mbox" role="dialog" aria-modal="true">
+      <input id="mq" autocomplete="off" spellcheck="false">
+      <div class="mlist" id="mlist"></div>
+      <div class="mfoot" id="mfoot"></div>
+    </div>
+  </div>
+  <div class="modal" id="dlg" hidden>
+    <div class="dbox" role="dialog" aria-modal="true">
+      <h3 id="dt"></h3>
+      <div id="dm"></div>
+      <div class="dact"><button class="btn" id="dno">Annuler</button><button class="btn cta" id="dyes">OK</button></div>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden></div>
+  <div class="toast" id="toast" hidden></div>
+</div>
+<span id="probe" hidden></span>
+<script src="app.js?v=1"></script>
+</body>
+</html>
