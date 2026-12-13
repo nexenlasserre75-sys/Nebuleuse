@@ -329,7 +329,40 @@ const neb = (() => { const out = []; const cols = ['#5b2bd6', '#1d4fd8', '#b0279
 const stars = Array.from({length: 1600}, () => { const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, r = Math.sqrt(1 - u * u);
   const t = Math.random(); return {x: r * Math.cos(a), y: u, z: r * Math.sin(a), b: Math.pow(Math.random(), 2.2), s: Math.random() < .04 ? 2 : 1, ph: Math.random() * 6.28, c: t < .15 ? '#ffd9b0' : t < .35 ? '#b8ccff' : '#ffffff'}; });
 
-const cam = {yaw: 0.6, pitch: -0.25, dist: 520, tx: 0, ty: 0, tz: 0, goal: null};
+/* brain shape: unit space, x = left/right, y = down, z = front */
+const brainMode = () => ui.shape !== 'free';
+function inBrain(x, y, z) {
+  const hx = Math.abs(x);
+  if (((hx - 0.47) / 0.56) ** 2 + ((y + 0.1) / 0.6) ** 2 + (z / 1.05) ** 2 <= 1) return true;                         // two hemispheres
+  if (((hx - 0.6) / 0.38) ** 2 + ((y - 0.28) / 0.3) ** 2 + ((z - 0.12) / 0.62) ** 2 <= 1) return true;                // temporal lobes
+  if ((hx / 0.6) ** 2 + ((y - 0.46) / 0.24) ** 2 + ((z + 0.7) / 0.32) ** 2 <= 1) return true;                          // cerebellum
+  return hx * hx + (z + 0.36) ** 2 <= 0.0196 && y >= 0.3 && y <= 1.05;                                                   // brainstem
+}
+const brainDust = (() => {
+  const out = []; let seed = 12345; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const d = 0.045, offs = [[d,0,0],[-d,0,0],[0,d,0],[0,-d,0],[0,0,d],[0,0,-d]];
+  let guard = 0;
+  while (out.length < 9000 && guard++ < 900000) {
+    const x = rnd() * 2.2 - 1.1, y = rnd() * 2.2 - 0.95, z = rnd() * 2.3 - 1.15;
+    if (!inBrain(x, y, z)) continue;
+    const surface = offs.some(([a, b, c]) => !inBrain(x + a, y + b, z + c));
+    if (!surface) continue;
+    // folds (gyri): brighter along wavy ridges
+    const g = Math.sin(11 * x + 3.2 * Math.sin(6 * z)) * Math.sin(10 * z + 2.6 * Math.sin(7 * y)) + 0.6 * Math.sin(14 * y + 4 * Math.sin(5 * x));
+    const ridge = Math.max(0, 1 - Math.abs(g) * 1.6);
+    const fiss = Math.abs(x) < 0.07 && y < 0.3 ? 0.25 : 1;
+    const cereb = (Math.abs(x) / 0.6) ** 2 + ((y - 0.46) / 0.24) ** 2 + ((z + 0.7) / 0.32) ** 2 <= 1.15;
+    out.push({x, y, z, b: (0.12 + 0.88 * ridge ** 1.5) * fiss, pink: cereb || y > 0.55 || rnd() < 0.18});
+  }
+  return out;
+})();
+const brainGlow = (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, 'rgba(120,70,230,.38)'); gr.addColorStop(.55, 'rgba(90,50,200,.14)'); gr.addColorStop(1, 'rgba(60,30,160,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 256, 256); return c; })();
+const ANCH = [[0.5,-0.2,0.6],[-0.5,-0.2,0.6],[0.5,-0.45,-0.15],[-0.5,-0.45,-0.15],[0.82,0.18,0.2],[-0.82,0.18,0.2],[0.45,0,-0.78],[-0.45,0,-0.78],[0,0.5,-0.7],[0.3,-0.1,0.1],[-0.3,-0.1,0.1]];
+const brainR = () => clamp(120 + 24 * Math.sqrt(G.nodes.length || 1), 150, 1400);
+function anchorOf(nd) { if (nd.ghost || !nd.top) return [0, -0.05, 0.05]; const keys = [...colorMap.keys()]; const i = keys.indexOf(nd.top); return ANCH[(i < 0 ? 9 : i) % ANCH.length]; }
+const cam = {yaw: 1.2, pitch: -0.12, dist: 700, tx: 0, ty: 0, tz: 0, goal: null};
 let lastCount = 0, G = {nodes: [], edges: [], byKey: new Map()}, graphDirty = true, alpha = 1, hover = null, selected = null, filterQ = '';
 const posMem = new Map();
 const hash = s => { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return (h >>> 0) / 4294967296; };
@@ -371,12 +404,18 @@ function simStep() {
       p.vx += dx * f; p.vy += dy * f; p.vz += dz * f; q.vx -= dx * f; q.vy -= dy * f; q.vz -= dz * f; } }
   for (const [A, B] of G.edges) { const p = A.p, q = B.p; const dx = q.x - p.x, dy = q.y - p.y, dz = q.z - p.z; const d = Math.sqrt(dx * dx + dy * dy + dz * dz) || 1;
     const f = (d - 62) / d * 0.05 * a; p.vx += dx * f; p.vy += dy * f; p.vz += dz * f; q.vx -= dx * f; q.vy -= dy * f; q.vz -= dz * f; }
-  for (const nd of N) { const p = nd.p; p.vx -= p.x * 0.0028 * a; p.vy -= p.y * 0.0028 * a; p.vz -= p.z * 0.0028 * a;
+  const BR = brainR(), brain = brainMode();
+  for (const nd of N) { const p = nd.p;
+    if (brain) { const [ax, ay, az] = anchorOf(nd); const k = 0.03 * a;
+      p.vx += (ax * BR * 0.9 - p.x) * k; p.vy += (ay * BR * 0.9 - p.y) * k; p.vz += (az * BR * 0.9 - p.z) * k;
+      if (!inBrain(p.x / BR, p.y / BR, p.z / BR)) { p.vx += (ax * BR * 0.7 - p.x) * 0.06; p.vy += (ay * BR * 0.7 - p.y) * 0.06; p.vz += (az * BR * 0.7 - p.z) * 0.06; } }
+    else { p.vx -= p.x * 0.0028 * a; p.vy -= p.y * 0.0028 * a; p.vz -= p.z * 0.0028 * a; }
     p.vx *= .72; p.vy *= .72; p.vz *= .72; p.x += clamp(p.vx, -20, 20); p.y += clamp(p.vy, -20, 20); p.z += clamp(p.vz, -20, 20); }
-  alpha *= 0.992;
+  alpha = brainMode() ? Math.max(alpha * 0.992, 0.03) : alpha * 0.992;
 }
 function cloudRadius() { let r = 60; for (const nd of G.nodes) { const p = nd.p; r = Math.max(r, Math.sqrt(p.x * p.x + p.y * p.y + p.z * p.z)); } return r; }
-function recenter() { cam.goal = {tx: 0, ty: 0, tz: 0, dist: clamp(cloudRadius() * 2.4 + 80, 200, 4000)}; }
+const homeDist = () => brainMode() ? brainR() * 3.1 : clamp(cloudRadius() * 2.4 + 80, 200, 4000);
+function recenter() { cam.goal = {tx: 0, ty: brainMode() ? brainR() * 0.12 : 0, tz: 0, dist: homeDist()}; }
 function focusNode(key) { const nd = G.byKey.get(key); if (!nd) return; cam.goal = {tx: nd.p.x, ty: nd.p.y, tz: nd.p.z, dist: clamp(cam.dist * .6, 140, 380)}; }
 function resize() {
   DPR = Math.min(window.devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight;
@@ -412,6 +451,20 @@ function draw(t) {
   for (const st of stars) { const [x, y, z] = rot(st.x, st.y, st.z); if (z <= 0.05) continue; const sx = W / 2 + x / z * F, sy2 = H / 2 + y / z * F;
     if (sx < -2 || sy2 < -2 || sx > W + 2 || sy2 > H + 2) continue;
     ctx.globalAlpha = (0.25 + 0.75 * st.b) * (reduce ? 1 : 0.8 + 0.2 * Math.sin(t * 0.0015 + st.ph)); ctx.fillStyle = st.c; ctx.fillRect(sx, sy2, st.s, st.s); }
+  // brain: glowing folded surface made of dust
+  if (brainMode()) {
+    const BR = brainR();
+    const [gx, gy, gz] = rot(-cam.tx, BR * 0.1 - cam.ty, -cam.tz); const gzz = gz + cam.dist;
+    if (gzz > 10) { const gs = BR * 2.8 * F / gzz; ctx.globalAlpha = 1; ctx.drawImage(brainGlow, CX + gx * F / gzz - gs / 2, H / 2 + gy * F / gzz - gs / 2, gs, gs); }
+    for (const pink of [false, true]) {
+      ctx.fillStyle = pink ? '#ff8fe0' : '#a98bff';
+      for (const q of brainDust) { if (q.pink !== pink) continue;
+        const [x, y, z] = rot(q.x * BR - cam.tx, q.y * BR - cam.ty, q.z * BR - cam.tz); const zz = z + cam.dist; if (zz < 8) continue;
+        const sc = F / zz, sx = CX + x * sc, sy2 = H / 2 + y * sc; if (sx < -4 || sy2 < -4 || sx > W + 4 || sy2 > H + 4) continue;
+        const depth = clamp(1.5 - zz / (cam.dist * 1.6), 0.2, 1);
+        ctx.globalAlpha = q.b * depth * 0.9; const sz = Math.max(1.1, sc * 2); ctx.fillRect(sx, sy2, sz, sz); }
+    }
+  }
   // nodes
   const proj = [];
   for (const nd of G.nodes) { const p = nd.p; const [x, y, z] = rot(p.x - cam.tx, p.y - cam.ty, p.z - cam.tz); const zz = z + cam.dist; if (zz < 8) continue;
@@ -560,7 +613,7 @@ function openNote(path, {focusTitle} = {}) {
   if (focusTitle) { tIn.focus(); tIn.select(); } else if (mode === 'edit' && W > 900) { ed.focus(); ed.setSelectionRange(ed.value.length, ed.value.length); }
 }
 function closeNote() { current = null; $('#note').hidden = true; $('#sugg').hidden = true; renderSide(); recenterSoft(); }
-function recenterSoft() { if (G.nodes.length) cam.goal = {tx: 0, ty: 0, tz: 0, dist: clamp(cloudRadius() * 2.4 + 80, 200, 4000)}; }
+function recenterSoft() { if (G.nodes.length || brainMode()) recenter(); }
 function renderNote(full) {
   const n = notes.get(current); if (!n) return;
   const f = folderOf(n.path);
@@ -802,6 +855,7 @@ const COMMANDS = [
   {t: 'Afficher les tags', run: () => openSide('tags')},
   {t: 'Créer un dossier', run: () => newFolder()},
   {t: 'Recentrer l’univers', run: recenter},
+  {t: 'Forme de l’univers : cerveau / libre', run: () => { ui.shape = brainMode() ? 'free' : 'brain'; saveUi(); alpha = 1; recenter(); toast(brainMode() ? 'Forme : cerveau' : 'Forme : univers libre'); }},
   {t: 'Activer / couper la rotation automatique', run: () => { ui.spin = !ui.spin; saveUi(); $('#spinBtn').classList.toggle('on', ui.spin); }},
   {t: 'Synchroniser maintenant', run: () => sync(true)},
   {t: 'Réglages et connexion GitHub', run: () => openSettings()},
