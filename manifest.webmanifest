@@ -1,6 +1,6 @@
 {
-  "name": "Nébuleuse",
-  "short_name": "Nébuleuse",
+  "name": "mind",
+  "short_name": "mind",
   "description": "Ton coffre de notes en univers 3D, relié à Claude.",
   "lang": "fr",
   "start_url": "./",

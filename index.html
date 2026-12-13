@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>Nébuleuse</title>
+<title>mind</title>
 <meta name="description" content="Ton coffre de notes en univers 3D, relié à Claude.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#05060f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Nébuleuse">
+<meta name="apple-mobile-web-app-title" content="mind">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=2">
+<link rel="stylesheet" href="app.css?v=3">
 </head>
 <body>
 <canvas id="space" aria-label="Univers des notes"></canvas>
@@ -52,7 +52,7 @@
 
   <section class="hud" id="hud">
     <div class="hud-top">
-      <div class="brand"><b>Nébuleuse</b><span id="stats">—</span></div>
+      <div class="brand"><b>mind</b><span id="stats">—</span></div>
       <label class="filter"><span data-ic="search"></span><input id="gfilter" type="search" placeholder="Filtrer l'univers…" autocomplete="off" spellcheck="false"></label>
     </div>
     <div class="hud-ctrl">
@@ -113,6 +113,6 @@ window.addEventListener('unhandledrejection',function(e){show('Erreur : '+(e.rea
 setTimeout(function(){if(!window.__neb)show('Le script de l’appli ne s’est pas lancé. Ferme l’appli complètement puis rouvre-la.');},5000);
 })();
 </script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

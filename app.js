@@ -1,4 +1,4 @@
-/* Nébuleuse — coffre de notes Markdown façon Obsidian, en univers 3D, synchronisé avec GitHub. */
+/* mind — coffre de notes Markdown façon Obsidian, en univers 3D, synchronisé avec GitHub. */
 {
 'use strict';
 const $ = s => document.querySelector(s);
@@ -197,11 +197,11 @@ async function sync(manual) {
       const rp = rootPrefix() + n.path;
       try {
         if (n.deleted) {
-          if (n.sha) await gh('DELETE', '/contents/' + encPath(rp), {message: 'Nébuleuse : supprime ' + n.path, sha: n.sha, branch: cfg.branch});
+          if (n.sha) await gh('DELETE', '/contents/' + encPath(rp), {message: 'mind : supprime ' + n.path, sha: n.sha, branch: cfg.branch});
           notes.delete(n.path);
         } else {
           const sent = n.content;
-          const r = await gh('PUT', '/contents/' + encPath(rp), {message: 'Nébuleuse : ' + (n.sha ? 'modifie ' : 'crée ') + n.path, content: b64enc(sent), branch: cfg.branch, ...(n.sha ? {sha: n.sha} : {})});
+          const r = await gh('PUT', '/contents/' + encPath(rp), {message: 'mind : ' + (n.sha ? 'modifie ' : 'crée ') + n.path, content: b64enc(sent), branch: cfg.branch, ...(n.sha ? {sha: n.sha} : {})});
           n.sha = r.content.sha; if (n.content === sent) n.dirty = false;
         }
       } catch (e) {
@@ -898,8 +898,8 @@ $('#vaultName').textContent = cfg.repo || 'Mon coffre';
 (async () => {
   try { const saved = await idb.get('notes'); if (Array.isArray(saved)) for (const n of saved) if (n && n.path) notes.set(n.path, n); } catch (e) {}
   if (!notes.size && !connected()) {
-    const w = '---\ntags: [nébuleuse]\n---\n# Bienvenue dans ton univers\n\nChaque note est une **étoile**. Quand une note en cite une autre avec [[Comment ça marche]], une ligne les relie.\n\n> [!tip] Pour commencer\n> Touche le nuage en bas de la barre de gauche pour relier ton coffre GitHub. Tes notes, et celles que Claude écrit pour toi, apparaîtront ici.\n\n- [ ] Relier GitHub\n- [ ] Créer ma première note\n';
-    const h = '---\ntags: [nébuleuse]\n---\n# Gestes\n\n- **Glisser** : faire tourner l’univers\n- **Pincer** : zoomer\n- **Deux doigts** : déplacer\n- **Toucher une étoile** : aperçu de la note\n\n# Écrire\n\n- `[[Titre]]` relie deux notes, même si la seconde n’existe pas encore\n- `#tag` range une note dans un thème\n- `- [ ]` crée une case à cocher\n\nRetour à [[Bienvenue dans ton univers]].\n';
+    const w = '---\ntags: [mind]\n---\n# Bienvenue dans ton univers\n\nChaque note est une **étoile**. Quand une note en cite une autre avec [[Comment ça marche]], une ligne les relie.\n\n> [!tip] Pour commencer\n> Touche le nuage en bas de la barre de gauche pour relier ton coffre GitHub. Tes notes, et celles que Claude écrit pour toi, apparaîtront ici.\n\n- [ ] Relier GitHub\n- [ ] Créer ma première note\n';
+    const h = '---\ntags: [mind]\n---\n# Gestes\n\n- **Glisser** : faire tourner l’univers\n- **Pincer** : zoomer\n- **Deux doigts** : déplacer\n- **Toucher une étoile** : aperçu de la note\n\n# Écrire\n\n- `[[Titre]]` relie deux notes, même si la seconde n’existe pas encore\n- `#tag` range une note dans un thème\n- `- [ ]` crée une case à cocher\n\nRetour à [[Bienvenue dans ton univers]].\n';
     notes.set('Bienvenue dans ton univers.md', {path: 'Bienvenue dans ton univers.md', content: w, sha: null, dirty: false, local: true, mtime: Date.now()});
     notes.set('Comment ça marche.md', {path: 'Comment ça marche.md', content: h, sha: null, dirty: false, local: true, mtime: Date.now() - 1000});
   }
