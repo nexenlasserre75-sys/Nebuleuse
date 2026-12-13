@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Nébuleuse">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=1">
+<link rel="stylesheet" href="app.css?v=2">
 </head>
 <body>
 <canvas id="space" aria-label="Univers des notes"></canvas>
@@ -106,6 +106,13 @@
   <div class="toast" id="toast" hidden></div>
 </div>
 <span id="probe" hidden></span>
-<script src="app.js?v=1"></script>
+<script>
+(function(){var n=0;function show(m){if(n++>4)return;var d=document.getElementById('bootErr');if(!d){d=document.createElement('pre');d.id='bootErr';d.style.cssText='position:fixed;z-index:99;left:60px;right:16px;bottom:16px;max-height:40vh;overflow:auto;background:#2a0f14;color:#ffd7da;border:1px solid #fb464c;border-radius:10px;padding:12px;font:13px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap';document.body.appendChild(d);}d.textContent+=m+'\n';}
+window.addEventListener('error',function(e){var t=e.target;if(t&&t!==window&&(t.src||t.href)){show('Fichier non chargé : '+(t.src||t.href));return;}show('Erreur : '+e.message+(e.filename?' ('+e.filename.split('/').pop()+' ligne '+e.lineno+')':''));},true);
+window.addEventListener('unhandledrejection',function(e){show('Erreur : '+(e.reason&&e.reason.message||e.reason));});
+setTimeout(function(){if(!window.__neb)show('Le script de l’appli ne s’est pas lancé. Ferme l’appli complètement puis rouvre-la.');},5000);
+})();
+</script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
