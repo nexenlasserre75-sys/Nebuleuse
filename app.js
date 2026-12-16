@@ -308,7 +308,7 @@ function dailyNote() {
 /* ---------- universe (3D) ---------- */
 const cv = $('#space'), ctx = cv.getContext('2d');
 let W = 0, H = 0, DPR = 1, F = 600;
-const PAL = ['#9b7bff', '#5ad1ff', '#ff7ad9', '#ffc46b', '#6dffb0', '#ff8a6b', '#7aa7ff', '#e6ff6b', '#c79bff', '#5affe0'];
+const PAL = ['#a48cff', '#8fd3ff', '#f0a6d8', '#ffd59a', '#9fe8c4', '#ffb08f', '#a9c1ff', '#e8f0a8', '#c9b3ff', '#9ff0e4'];
 let colorMap = new Map();
 const colorFor = f => { if (!f) return '#b9a8ff'; if (colorMap.has(f)) return colorMap.get(f); let h = 0; for (const c of f) h = (h * 31 + c.charCodeAt(0)) >>> 0; return PAL[h % PAL.length]; };
 const sprites = new Map();
@@ -319,15 +319,25 @@ function sprite(color) {
   gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.12, '#ffffff'); gr.addColorStop(0.22, color); gr.addColorStop(0.45, color + '55'); gr.addColorStop(1, color + '00');
   g.fillStyle = gr; g.fillRect(0, 0, s, s); sprites.set(color, c); return c;
 }
-const neb = (() => { const out = []; const cols = ['#5b2bd6', '#1d4fd8', '#b0279e', '#2a7bd9', '#6b2bd6', '#c2367a'];
-  for (let i = 0; i < 7; i++) { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
-    const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, cols[i % cols.length] + '50'); gr.addColorStop(.5, cols[i % cols.length] + '18'); gr.addColorStop(1, cols[i % cols.length] + '00');
-    g.fillStyle = gr; g.fillRect(0, 0, 256, 256);
-    const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, r = Math.sqrt(1 - u * u);
-    out.push({x: r * Math.cos(a), y: u * .6, z: r * Math.sin(a), size: 0.9 + Math.random() * 0.9, img: c}); }
+const neb = (() => { const out = []; let seed = 777; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const blob = (col, a0, a1) => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+    const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, col + a0); gr.addColorStop(.5, col + a1); gr.addColorStop(1, col + '00'); g.fillStyle = gr; g.fillRect(0, 0, 256, 256); return c; };
+  // voie lactée : bande de poussière pâle sur un grand cercle incliné
+  const cols = ['#9fb0d8', '#c8b9a6', '#8d9cc4', '#b7aac9'];
+  for (let i = 0; i < 46; i++) { const [x, y, z] = band(rnd() * Math.PI * 2, (rnd() - 0.5) * 0.22);
+    out.push({x, y, z, size: 0.35 + rnd() * 0.5, img: blob(cols[i % cols.length], '1a', '07')}); }
+  // une nébuleuse violette discrète, au loin
+  out.push({x: 0.55, y: -0.35, z: 0.76, size: 1.3, img: blob('#6a3fc9', '20', '09')});
+  out.push({x: -0.7, y: 0.25, z: -0.66, size: 1.0, img: blob('#3b4fa8', '16', '06')});
   return out; })();
-const stars = Array.from({length: 1600}, () => { const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, r = Math.sqrt(1 - u * u);
-  const t = Math.random(); return {x: r * Math.cos(a), y: u, z: r * Math.sin(a), b: Math.pow(Math.random(), 2.2), s: Math.random() < .04 ? 2 : 1, ph: Math.random() * 6.28, c: t < .15 ? '#ffd9b0' : t < .35 ? '#b8ccff' : '#ffffff'}; });
+function band(a, w) { const t = 0.5; let x = Math.cos(a), y0 = w, z0 = Math.sin(a); const n = Math.hypot(x, y0, z0); x /= n; y0 /= n; z0 /= n;
+  return [x, y0 * Math.cos(t) - z0 * Math.sin(t), y0 * Math.sin(t) + z0 * Math.cos(t)]; }
+const starCol = () => { const t = Math.random(); return t < .08 ? '#ffc9a0' : t < .2 ? '#ffe7c8' : t < .38 ? '#d6e0ff' : t < .45 ? '#aec2ff' : '#ffffff'; };
+const stars = [];
+for (let i = 0; i < 4200; i++) { let x, y, z; const inBand = i < 1800;
+  if (inBand) [x, y, z] = band(Math.random() * Math.PI * 2, (Math.random() + Math.random() + Math.random() - 1.5) * 0.12);
+  else { const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, r = Math.sqrt(1 - u * u); x = r * Math.cos(a); y = u; z = r * Math.sin(a); }
+  const b = Math.pow(Math.random(), 3.2); stars.push({x, y, z, b: inBand ? b * 0.65 : b, s: b > 0.85 ? 2 : b > 0.55 ? 1.4 : 1, ph: Math.random() * 6.28, c: starCol()}); }
 
 /* brain shape: unit space, x = left/right, y = down, z = front */
 const brainMode = () => ui.shape !== 'free';
@@ -357,7 +367,7 @@ const brainDust = (() => {
   return out;
 })();
 const brainGlow = (() => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
-  const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, 'rgba(120,70,230,.38)'); gr.addColorStop(.55, 'rgba(90,50,200,.14)'); gr.addColorStop(1, 'rgba(60,30,160,0)');
+  const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, 'rgba(110,80,200,.16)'); gr.addColorStop(.55, 'rgba(70,60,150,.06)'); gr.addColorStop(1, 'rgba(40,30,110,0)');
   g.fillStyle = gr; g.fillRect(0, 0, 256, 256); return c; })();
 const ANCH = [[0.5,-0.2,0.6],[-0.5,-0.2,0.6],[0.5,-0.45,-0.15],[-0.5,-0.45,-0.15],[0.82,0.18,0.2],[-0.82,0.18,0.2],[0.45,0,-0.78],[-0.45,0,-0.78],[0,0.5,-0.7],[0.3,-0.1,0.1],[-0.3,-0.1,0.1]];
 const brainR = () => clamp(120 + 24 * Math.sqrt(G.nodes.length || 1), 150, 1400);
@@ -460,19 +470,19 @@ function draw(t) {
     ctx.globalAlpha = Math.min(1, z * 1.2); ctx.drawImage(nb.img, sx - s / 2, sy2 - s / 2, s, s); }
   for (const st of stars) { const [x, y, z] = rot(st.x, st.y, st.z); if (z <= 0.05) continue; const sx = W / 2 + x / z * F, sy2 = H / 2 + y / z * F;
     if (sx < -2 || sy2 < -2 || sx > W + 2 || sy2 > H + 2) continue;
-    ctx.globalAlpha = (0.25 + 0.75 * st.b) * (reduce ? 1 : 0.8 + 0.2 * Math.sin(t * 0.0015 + st.ph)); ctx.fillStyle = st.c; ctx.fillRect(sx, sy2, st.s, st.s); }
+    ctx.globalAlpha = (0.12 + 0.88 * st.b) * (reduce ? 1 : 0.9 + 0.1 * Math.sin(t * 0.0012 + st.ph)); ctx.fillStyle = st.c; ctx.fillRect(sx, sy2, st.s, st.s); }
   // brain: glowing folded surface made of dust
   if (brainMode()) {
     const BR = brainR();
     const [gx, gy, gz] = rot(-cam.tx, BR * 0.1 - cam.ty, -cam.tz); const gzz = gz + cam.dist;
     if (gzz > 10) { const gs = BR * 2.8 * F / gzz; ctx.globalAlpha = 1; ctx.drawImage(brainGlow, CX + gx * F / gzz - gs / 2, H / 2 + gy * F / gzz - gs / 2, gs, gs); }
     for (const pink of [false, true]) {
-      ctx.fillStyle = pink ? '#ff8fe0' : '#a98bff';
+      ctx.fillStyle = pink ? '#9c86e8' : '#cfd3e6';
       for (const q of brainDust) { if (q.pink !== pink) continue;
         const [x, y, z] = rot(q.x * BR - cam.tx, q.y * BR - cam.ty, q.z * BR - cam.tz); const zz = z + cam.dist; if (zz < 8) continue;
         const sc = F / zz, sx = CX + x * sc, sy2 = H / 2 + y * sc; if (sx < -4 || sy2 < -4 || sx > W + 4 || sy2 > H + 4) continue;
         const depth = clamp(1.5 - zz / (cam.dist * 1.6), 0.2, 1);
-        ctx.globalAlpha = q.b * depth * 0.9; const sz = Math.max(1.1, sc * 2); ctx.fillRect(sx, sy2, sz, sz); }
+        ctx.globalAlpha = q.b * depth * 0.6; const sz = Math.max(1.1, sc * 2); ctx.fillRect(sx, sy2, sz, sz); }
     }
   }
   // nodes
@@ -491,7 +501,7 @@ function draw(t) {
     const on = focus && (a === focus || b === focus);
     const depth = clamp(1.4 - (A.z + B.z) / 2 / (cam.dist * 2.2), 0.15, 1);
     ctx.globalAlpha = on ? 0.9 : (focus || fq ? 0.06 : 0.22 * depth);
-    ctx.strokeStyle = on ? '#c4b2ff' : '#8f86d9';
+    ctx.strokeStyle = on ? '#cfc6ff' : '#7f88a8';
     ctx.beginPath(); ctx.moveTo(A.x, A.y); ctx.lineTo(B.x, B.y); ctx.stroke(); }
   // glows
   for (const o of proj) { const nd = o.nd; if (hidden(nd)) continue;
