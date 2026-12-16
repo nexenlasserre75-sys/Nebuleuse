@@ -372,7 +372,8 @@ function buildGraph() {
   const cnt = new Map(); for (const n of live()) { const t = folderOf(n.path).split('/')[0]; if (t) cnt.set(t, (cnt.get(t) || 0) + 1); }
   colorMap = new Map([...cnt].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0])).map(([t], i) => [t, PAL[i % PAL.length]]));
   for (const n of live()) { const f = folderOf(n.path); const top = f.split('/')[0];
-    nodes.set(n.path, {key: n.path, title: titleOf(n.path), folder: f, top, ghost: false, deg: 0, color: colorFor(top)}); }
+    const tg = tagsOf(n.content); const kind = n.path === 'Projets.md' || (tg.includes('projet') && tg.includes('claude')) ? 2 : tg.includes('projet') ? 1 : 0;
+    nodes.set(n.path, {key: n.path, title: titleOf(n.path), folder: f, top, ghost: false, deg: 0, kind, color: n.path === 'Projets.md' ? '#ffd76a' : colorFor(top)}); }
   for (const n of live()) for (const t of linksOf(n.content)) {
     const tg = byTitle(t); let k;
     if (tg) k = tg.path; else { k = '?' + t.toLowerCase(); if (!nodes.has(k)) nodes.set(k, {key: k, title: t, folder: '', top: '', ghost: true, deg: 0, color: '#6c6c80'}); }
@@ -394,7 +395,7 @@ function buildGraph() {
     let p = posMem.get(nd.key);
     if (!p) { const h1 = hash(nd.key), h2 = hash(nd.key + '*'), h3 = hash('#' + nd.key); const u = h1 * 2 - 1, a = h2 * Math.PI * 2, r = 60 + h3 * 160, q = Math.sqrt(1 - u * u);
       p = {x: q * Math.cos(a) * r, y: u * r, z: q * Math.sin(a) * r, vx: 0, vy: 0, vz: 0}; posMem.set(nd.key, p); }
-    nd.p = p; nd.r = 2.4 + Math.min(9, Math.sqrt(nd.deg) * 1.5);
+    nd.p = p; nd.r = 2.4 + Math.min(9, Math.sqrt(nd.deg) * 1.5); if (nd.kind === 2) nd.r = Math.max(nd.r, 12); else if (nd.kind === 1) nd.r = Math.max(nd.r, 6.5);
   }
   G = {nodes: [...nodes.values()], edges: [...edges.values()], byKey: nodes};
   const grew = G.nodes.length > lastCount * 1.5 + 3; lastCount = G.nodes.length;
@@ -497,22 +498,24 @@ function draw(t) {
     const dim = (focus && !nb.has(nd)) || (fq && !match(nd));
     const size = Math.max(3, nd.r * o.s * 6) * (nd === focus ? 1.5 : 1);
     ctx.globalAlpha = (dim ? 0.18 : 1) * clamp(1.6 - o.z / (cam.dist * 2.4), 0.35, 1) * (nd.ghost ? 0.5 : 1);
-    ctx.drawImage(sprite(nd === current_nd() ? '#ffffff' : nd.color), o.x - size / 2, o.y - size / 2, size, size); }
+    ctx.drawImage(sprite(nd === current_nd() ? '#ffffff' : nd.color), o.x - size / 2, o.y - size / 2, size, size);
+    if (nd.kind === 2) { ctx.globalCompositeOperation = 'source-over'; ctx.lineWidth = 1.6; ctx.strokeStyle = nd.color; ctx.beginPath(); ctx.arc(o.x, o.y, Math.max(9, size * 0.32), 0, Math.PI * 2); ctx.stroke(); ctx.globalCompositeOperation = 'lighter'; } }
   ctx.globalCompositeOperation = 'source-over';
   // labels
   ctx.font = '500 12.5px -apple-system,BlinkMacSystemFont,"Inter",sans-serif'; ctx.textAlign = 'center'; ctx.lineJoin = 'round';
   let shown = 0; const boxes = [];
-  const order = proj.slice().sort((a, b) => (nb.has(b.nd) || (fq && match(b.nd))) - (nb.has(a.nd) || (fq && match(a.nd))) || (b.nd === focus) - (a.nd === focus) || b.s * (b.nd.r + 2) - a.s * (a.nd.r + 2));
+  const order = proj.slice().sort((a, b) => (b.nd.kind === 2) - (a.nd.kind === 2) || (nb.has(b.nd) || (fq && match(b.nd))) - (nb.has(a.nd) || (fq && match(a.nd))) || (b.nd === focus) - (a.nd === focus) || b.s * (b.nd.r + 2) - a.s * (a.nd.r + 2));
   for (const o of order) { if (shown >= 70) break; const nd = o.nd; if (hidden(nd)) continue;
-    const important = nb.has(nd) || (fq && match(nd)), near = o.s > 0.9;
+    const important = nb.has(nd) || (fq && match(nd)) || (nd.kind === 2 && !focus && !fq), near = o.s > 0.9;
     if (!near && !important) continue; if (focus && !nb.has(nd) && !(fq && match(nd))) continue;
+    ctx.font = nd.kind === 2 ? '700 15px -apple-system,BlinkMacSystemFont,"Inter",sans-serif' : nd.kind === 1 ? '600 13px -apple-system,BlinkMacSystemFont,"Inter",sans-serif' : '500 12.5px -apple-system,BlinkMacSystemFont,"Inter",sans-serif';
     const y = o.y + Math.max(8, nd.r * o.s * 1.6) + 12; const label = nd.title.length > 34 ? nd.title.slice(0, 32) + '…' : nd.title;
     const w = ctx.measureText(label).width, bx = {l: o.x - w / 2 - 3, r: o.x + w / 2 + 3, t: y - 12, b: y + 4};
     if (nd !== focus && boxes.some(q => bx.l < q.r && bx.r > q.l && bx.t < q.b && bx.b > q.t)) continue;
     boxes.push(bx);
     ctx.globalAlpha = important ? 1 : clamp((o.s - 0.9) * 2.5, 0, 0.85);
     ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(5,6,15,.85)'; ctx.strokeText(label, o.x, y);
-    ctx.fillStyle = nd === focus ? '#ffffff' : nd.ghost ? '#8d8da0' : '#e4defa'; ctx.fillText(label, o.x, y); shown++; }
+    ctx.fillStyle = nd === focus ? '#ffffff' : nd.ghost ? '#8d8da0' : nd.kind === 2 ? nd.color : '#e4defa'; ctx.fillText(label, o.x, y); shown++; }
   ctx.globalAlpha = 1;
   frameProj = proj;
 }
