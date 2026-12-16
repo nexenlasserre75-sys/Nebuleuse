@@ -380,6 +380,15 @@ function buildGraph() {
     const ek = n.path < k ? n.path + '\u0001' + k : k + '\u0001' + n.path;
     if (!edges.has(ek)) edges.set(ek, [nodes.get(n.path), nodes.get(k)]);
   }
+  // branches : chaque note se rattache à la note-projet de son dossier (Cours/Cours.md), et chaque note-projet à Projets.md
+  const addEdge = (a, b) => { if (a === b || !nodes.has(a) || !nodes.has(b)) return false; const ek = a < b ? a + '\u0001' + b : b + '\u0001' + a; if (!edges.has(ek)) edges.set(ek, [nodes.get(a), nodes.get(b)]); return true; };
+  const hubOf = f => f ? f + '/' + f.split('/').pop() + '.md' : 'Projets.md';
+  for (const n of live()) {
+    let f = folderOf(n.path); const isHub = f && n.path === hubOf(f);
+    if (!f) continue;
+    if (isHub) f = folderOf(f);
+    while (true) { const h = hubOf(f); if (notes.get(h) && !notes.get(h).deleted && (f || isHub) && addEdge(n.path, h)) break; if (!f) break; f = folderOf(f); }
+  }
   for (const [a, b] of edges.values()) { a.deg++; b.deg++; }
   for (const nd of nodes.values()) {
     let p = posMem.get(nd.key);
