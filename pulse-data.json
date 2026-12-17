@@ -1,0 +1,1237 @@
+{
+ "maj": "2026-12-17T15:10:00+01:00",
+ "titre": "+12,1 % d’entreprises créées en France en un an",
+ "brief": [
+  "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
+  "L’information et communication est le secteur qui accélère le plus : +41,5 % sur douze mois à fin septembre.",
+  "La Banque centrale européenne vient de relever son taux de dépôt à 2,75 % : emprunter coûte plus cher, démarrer léger devient un avantage."
+ ],
+ "kpi": [
+  {
+   "n": "France",
+   "v": 113082,
+   "d": "octobre 2026",
+   "e": -4.5,
+   "x": "sur un mois",
+   "s": "Insee",
+   "u": "https://insee.fr/fr/statistiques/9140358",
+   "l": [
+    99397,
+    103601,
+    103900,
+    104728,
+    106646,
+    100177,
+    111049,
+    108816,
+    109630,
+    117371,
+    118374,
+    113082
+   ]
+  },
+  {
+   "n": "États-Unis",
+   "v": 513508,
+   "d": "demandes, novembre 2026",
+   "e": 2.5,
+   "x": "sur un mois",
+   "s": "Census Bureau",
+   "u": "https://www.census.gov/econ/bfs/",
+   "l": [
+    534947,
+    501609,
+    513508
+   ]
+  },
+  {
+   "n": "Argent levé",
+   "v": 50,
+   "p": "",
+   "q": " Md$",
+   "d": "startups, monde, novembre",
+   "e": 18,
+   "x": "sur un an",
+   "s": "Crunchbase News",
+   "u": "https://news.crunchbase.com/",
+   "hot": 1,
+   "l": []
+  },
+  {
+   "n": "Royaume-Uni",
+   "v": 193789,
+   "d": "3e trimestre 2026",
+   "e": 0.8,
+   "x": "sur un trimestre",
+   "s": "Companies House",
+   "u": "https://www.gov.uk/government/statistics/incorporated-companies-in-the-uk-july-to-september-2026",
+   "l": [
+    184888,
+    204612,
+    192287,
+    193789
+   ]
+  }
+ ],
+ "jour": {
+  "France": 3623,
+  "États-Unis": 17117,
+  "Royaume-Uni": 2106
+ },
+ "mois": [
+  "nov.",
+  "déc.",
+  "janv.",
+  "févr.",
+  "mars",
+  "avr.",
+  "mai",
+  "juin",
+  "juil.",
+  "août",
+  "sept.",
+  "oct."
+ ],
+ "series": {
+  "Total": [
+   99397,
+   103601,
+   103900,
+   104728,
+   106646,
+   100177,
+   111049,
+   108816,
+   109630,
+   117371,
+   118374,
+   113082
+  ],
+  "Commerce": [
+   14422,
+   15151,
+   15063,
+   15490,
+   15698,
+   15242,
+   16398,
+   16518,
+   17000,
+   19374,
+   20146
+  ],
+  "Info et com": [
+   7095,
+   7212,
+   7694,
+   7736,
+   8156,
+   7914,
+   9878,
+   8869,
+   9566,
+   10184,
+   9985
+  ],
+  "Soutien aux entreprises": [
+   26499,
+   28336,
+   27857,
+   27856,
+   28628,
+   26867,
+   30482,
+   29451,
+   28884,
+   30534,
+   31785
+  ],
+  "Transports": [
+   8931,
+   9546,
+   9493,
+   9484,
+   9346,
+   8216,
+   8854,
+   9243,
+   10216,
+   11661,
+   11240
+  ],
+  "Construction": [
+   7206,
+   7110,
+   7513,
+   7357,
+   7499,
+   7508,
+   7686,
+   8010,
+   8274,
+   8098,
+   8018
+  ]
+ },
+ "secteurs": [
+  [
+   "Information et communication",
+   41.5,
+   9985
+  ],
+  [
+   "Soutien aux entreprises",
+   18.8,
+   31785
+  ],
+  [
+   "Commerce et réparation auto",
+   14.9,
+   20146
+  ],
+  [
+   "Industrie manufacturière",
+   11.2,
+   4362
+  ],
+  [
+   "Enseignement, santé, social",
+   8.3,
+   10739
+  ],
+  [
+   "Hébergement et restauration",
+   8.0,
+   4469
+  ],
+  [
+   "Construction",
+   7.3,
+   8018
+  ],
+  [
+   "Services aux ménages",
+   6.3,
+   11196
+  ],
+  [
+   "Immobilier",
+   6.1,
+   3392
+  ],
+  [
+   "Transports et entreposage",
+   1.3,
+   11240
+  ],
+  [
+   "Finance et assurance",
+   -9.9,
+   2187
+  ]
+ ],
+ "types": [
+  [
+   "Micro-entrepreneurs",
+   741730
+  ],
+  [
+   "Sociétés",
+   262419
+  ],
+  [
+   "Entreprises individuelles",
+   97266
+  ]
+ ],
+ "regions": [
+  [
+   "États-Unis",
+   31
+  ],
+  [
+   "Europe",
+   10.7
+  ],
+  [
+   "Asie",
+   6
+  ],
+  [
+   "Reste du monde",
+   2.3
+  ]
+ ],
+ "monde": [
+  [
+   "Brésil",
+   979211,
+   2024,
+   -10,
+   -52
+  ],
+  [
+   "Royaume-Uni",
+   841138,
+   2024,
+   53,
+   -1
+  ],
+  [
+   "Afrique du Sud",
+   494475,
+   2024,
+   -30,
+   24
+  ],
+  [
+   "Australie",
+   316561,
+   2024,
+   -25,
+   134
+  ],
+  [
+   "Chine",
+   286640,
+   2024,
+   35,
+   104
+  ],
+  [
+   "France",
+   286548,
+   2024,
+   47,
+   2
+  ],
+  [
+   "Russie",
+   214957,
+   2024,
+   58,
+   60
+  ],
+  [
+   "Indonésie",
+   182200,
+   2024,
+   -3,
+   115
+  ],
+  [
+   "Inde",
+   173712,
+   2024,
+   21,
+   78
+  ],
+  [
+   "Hong Kong",
+   145053,
+   2024,
+   22,
+   114
+  ],
+  [
+   "Arabie saoudite",
+   141067,
+   2024,
+   24,
+   45
+  ],
+  [
+   "Nigeria",
+   136961,
+   2022,
+   9,
+   8
+  ],
+  [
+   "Viêt Nam",
+   136757,
+   2024,
+   16,
+   107
+  ],
+  [
+   "Canada",
+   131783,
+   2022,
+   56,
+   -106
+  ],
+  [
+   "Corée du Sud",
+   128455,
+   2023,
+   36,
+   128
+  ],
+  [
+   "Chili",
+   123159,
+   2023,
+   -33,
+   -71
+  ],
+  [
+   "Espagne",
+   118193,
+   2024,
+   40,
+   -4
+  ],
+  [
+   "Italie",
+   115689,
+   2024,
+   43,
+   12
+  ],
+  [
+   "Turquie",
+   115401,
+   2024,
+   39,
+   35
+  ],
+  [
+   "Pérou",
+   111997,
+   2024,
+   -10,
+   -75
+  ]
+ ],
+ "levees": [
+  [
+   "Databricks",
+   4000,
+   "M$",
+   "Données et IA pour les entreprises",
+   "États-Unis",
+   "16 déc."
+  ],
+  [
+   "Ramp",
+   3000,
+   "M$",
+   "Cartes et gestion des dépenses",
+   "États-Unis",
+   "16 déc."
+  ],
+  [
+   "Cyera",
+   1000,
+   "M$",
+   "Protection des données",
+   "Israël",
+   "16 déc."
+  ],
+  [
+   "Halter",
+   255,
+   "M$",
+   "Colliers solaires qui remplacent les clôtures",
+   "",
+   "15 déc."
+  ],
+  [
+   "Irregular",
+   200,
+   "M$",
+   "Tests de sécurité des modèles d’IA",
+   "Israël",
+   "15 déc."
+  ],
+  [
+   "Goodfire",
+   200,
+   "M$",
+   "Comprendre l’intérieur des IA",
+   "États-Unis",
+   "15 déc."
+  ],
+  [
+   "SHINE Technologies",
+   187,
+   "M$",
+   "Fusion et isotopes médicaux",
+   "États-Unis",
+   "15 déc."
+  ],
+  [
+   "Terray Therapeutics",
+   157,
+   "M$",
+   "Découverte de médicaments",
+   "États-Unis",
+   "16 déc."
+  ],
+  [
+   "Doppel",
+   150,
+   "M$",
+   "Contre l’usurpation d’identité",
+   "États-Unis",
+   "15 déc."
+  ],
+  [
+   "AI Clearing",
+   32,
+   "M$",
+   "Suivi de chantiers énergétiques par IA",
+   "États-Unis",
+   "15 déc."
+  ]
+ ],
+ "leveesFr": [
+  [
+   "Hestia",
+   100,
+   "M€",
+   "Leasing immobilier",
+   "France",
+   "10 déc."
+  ],
+  [
+   "Leopol",
+   53,
+   "M€",
+   "Application de navigation",
+   "France",
+   "10 déc."
+  ],
+  [
+   "Fundora",
+   10,
+   "M€",
+   "",
+   "France",
+   "4 déc."
+  ],
+  [
+   "VALUSED",
+   2.5,
+   "M€",
+   "Pièces auto de réemploi",
+   "France",
+   "10 déc."
+  ],
+  [
+   "Casawatt",
+   1.5,
+   "M€",
+   "",
+   "France",
+   "8 déc."
+  ]
+ ],
+ "actus": [
+  [
+   "La BCE relève ses taux pour la troisième fois de l’année",
+   "Reuters",
+   "14:57",
+   "https://www.boursorama.com/actualite-economique/actualites/la-bce-releve-ses-taux-pour-la-troisieme-fois-cette-annee-l-inflation-reste-tenace-96a87fae95bbb84f7422741903f7d040"
+  ],
+  [
+   "CGI veut racheter le français Aubay pour un milliard d’euros",
+   "Les Affaires",
+   "17 déc.",
+   "https://www.lesaffaires.com/bourse/actualites-boursieres/les-nouvelles-financieres-du-jeudi-17-decembre"
+  ],
+  [
+   "AppLovin met 1,5 milliard de dollars sur la table pour Criteo",
+   "AFP",
+   "08:05",
+   "https://www.boursorama.com/actualite-economique/"
+  ],
+  [
+   "Amendes de l’Union européenne : le palmarès des géants de la tech",
+   "Boursorama",
+   "14:41",
+   "https://www.boursorama.com/actualite-economique/actualites/tiktok-google-apple-les-plus-grosses-amendes-de-l-ue-contre-les-mastodontes-de-la-tech-08fc1e1db8ac7a31885bba70ffe9cf8b"
+  ],
+  [
+   "États-Unis : les prix des importations montent, contre toute attente",
+   "Reuters",
+   "14:58",
+   "https://www.boursorama.com/actualite-economique/actualites/les-prix-a-l-importation-aux-etats-unis-ont-augmente-de-maniere-inattendue-en-novembre-e5c926ae1ac28ade235e4785450921f2"
+  ],
+  [
+   "Chômage américain : les inscriptions au plus bas depuis 57 ans",
+   "Reuters",
+   "14:39",
+   "https://www.boursorama.com/actualite-economique/actualites/les-demandes-hebdomadaires-d-allocations-chomage-aux-etats-unis-tombent-a-leur-plus-bas-niveau-depuis-plus-de-57-ans-79e83f7325f6d489cd96513362422aae"
+  ],
+  [
+   "Charbon : la consommation mondiale bat un record en 2026",
+   "Boursorama",
+   "14:23",
+   "https://www.boursorama.com/actualite-economique/actualites/energie-le-monde-n-a-jamais-consomme-autant-de-charbon-pousse-par-la-guerre-au-moyen-orient-47c1bd467595fde226164a97f6a9c8ea"
+  ]
+ ],
+ "agenda": [
+  [
+   "2026-12-17",
+   "14:15",
+   "La BCE passe son taux de dépôt à 2,75 %"
+  ],
+  [
+   "2026-12-17",
+   "soir",
+   "Résultats de Micron et de Nike"
+  ],
+  [
+   "2027-01-13",
+   "",
+   "Créations d’entreprises aux États-Unis, chiffres de décembre"
+  ]
+ ],
+ "registre": [
+  [
+   "NO",
+   "Pokevending AS",
+   "Bærum",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "US",
+   "VeyraLB LLC",
+   "Denver",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Eivalab AS",
+   "Oslo",
+   "Programmation",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Hovden Golfsimulator AS",
+   "Bykle",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "US",
+   "MileSun Commerce, Inc.",
+   "Denver",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Nordic Cosmetology Group AS",
+   "Bodø",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "US",
+   "Luxevia Commerce LLC",
+   "Greenwood Village",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Nordtind Charter AS",
+   "Sula",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Bjordal Kraft AS",
+   "Vindafjord",
+   "Énergie",
+   "2026-12-17"
+  ],
+  [
+   "US",
+   "Stonebridge Goods LLC",
+   "Monument",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Avento Bil AS",
+   "Drammen",
+   "Commerce",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Edgestreak AS",
+   "Bodø",
+   "Programmation",
+   "2026-12-17"
+  ],
+  [
+   "US",
+   "Alpine Harbor Inc",
+   "Littleton",
+   "",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Eiker Multiservice AS",
+   "Øvre Eiker",
+   "Services aux bâtiments",
+   "2026-12-17"
+  ],
+  [
+   "NO",
+   "Axomar AS",
+   "Oslo",
+   "Programmation",
+   "2026-12-17"
+  ],
+  [
+   "US",
+   "Viisual Media LLC",
+   "Elizabeth",
+   "",
+   "2026-12-16"
+  ],
+  [
+   "US",
+   "Bear Claw Landscaping LLC",
+   "Denver",
+   "",
+   "2026-12-16"
+  ],
+  [
+   "US",
+   "Seventh Letter Tattoo LLC",
+   "Denver",
+   "",
+   "2026-12-16"
+  ],
+  [
+   "US",
+   "The Retreat BNB LLC",
+   "Denver",
+   "",
+   "2026-12-16"
+  ]
+ ],
+ "registreNO": 208,
+ "produits": [
+  [
+   "LedaChat, une alternative libre à ManyChat",
+   "https://www.ledachat.com",
+   2,
+   "2026-12-14T20:53:16Z"
+  ],
+  [
+   "KinetiCAD : un devis d’usinage en une minute",
+   "https://kineticad.ai/",
+   2,
+   "2026-12-14T18:39:29Z"
+  ],
+  [
+   "OwnBarcode : des étiquettes code-barres dans le navigateur",
+   "https://ownbarcode.com/",
+   3,
+   "2026-12-14T19:52:49Z"
+  ],
+  [
+   "Dis : dessiner à côté de ses agents de code",
+   "https://disein.app/",
+   3,
+   "2026-12-14T19:59:31Z"
+  ],
+  [
+   "Potato Timer, un minuteur de travail",
+   "https://www.potatotimer.com/",
+   2,
+   "2026-12-14T18:39:20Z"
+  ],
+  [
+   "Wisdom Table, créé à 80 ans avec l’IA",
+   "https://wisdomtable.ai/",
+   203,
+   "2026-12-16T23:02:25Z"
+  ]
+ ],
+ "projets": [
+  [
+   "ACE-Music/ACE-Music-V1-Flash",
+   "Chansons complètes à partir d’un texte",
+   2285
+  ],
+  [
+   "anomalyco/blood",
+   "Langage de programmation système",
+   1740
+  ],
+  [
+   "petergpt/cpp-3d-styles",
+   "630 styles d’animation 3D",
+   1550
+  ],
+  [
+   "philschmidd/veyra-wallet",
+   "Prototype de portefeuille crypto",
+   680
+  ],
+  [
+   "lovisdotio/cloud-lab",
+   "Nuages 3D dans le navigateur",
+   645
+  ]
+ ],
+ "changes": {
+  "date": "2026-12-16",
+  "USD": 1.0704,
+  "GBP": 0.83885,
+  "CHF": 0.9326,
+  "JPY": 173.42,
+  "CNY": 7.1843
+ },
+ "crypto": {
+  "date": "17 déc., matin",
+  "BTC": [
+   45540,
+   4.1
+  ],
+  "ETH": [
+   1444,
+   5.5
+  ]
+ },
+ "gens": {
+  "Ils explosent": [
+   [
+    "Foody, Hiremath et Midha",
+    "Mercor",
+    "2,2 Md$ chacun",
+    "Milliardaires à 22 ans",
+    "Ils ont relié des experts aux labos d’IA, et facturé avant de lever le moindre euro.",
+    "Vends d’abord, lève ensuite.",
+    "https://www.forbes.com/sites/simonemelvin/2026/03/10/the-worlds-youngest-billionaires-2026/"
+   ],
+   [
+    "Anton Osika et Fabian Hedin",
+    "Lovable, Suède",
+    "100 M$ de revenus annuels en 8 mois",
+    "Créer une appli en parlant",
+    "Ils ont ouvert la création de logiciels à ceux qui ne savent pas coder.",
+    "Rends simple ce qui était réservé aux experts.",
+    "https://en.wikipedia.org/wiki/Anton_Osika"
+   ],
+   [
+    "Truell, Sanger, Asif et Lunnemark",
+    "Cursor",
+    "Quatre fortunes vers 25 ans",
+    "L’éditeur de code dopé à l’IA",
+    "Un outil ouvert toute la journée par des gens prêts à payer pour aller plus vite.",
+    "Vise un outil utilisé tous les jours.",
+    "https://ffnews.com/news/the-world-s-youngest-self-made-ai-billionaires-ranked-04bd17e9"
+   ]
+  ],
+  "Seuls aux commandes": [
+   [
+    "Maor Shlomo",
+    "Base44",
+    "Vendu 80 M$ à Wix",
+    "Six mois après le lancement",
+    "Parti d’un projet perso, il a atteint 300 000 utilisateurs presque sans équipe.",
+    "Petit, rapide, puis racheté par plus gros.",
+    "https://www.solobusinesshub.com/success-stories/one-person-company-examples/"
+   ],
+   [
+    "Pieter Levels",
+    "Photo AI, Nomads, Remote OK",
+    "Environ 165 k$ par mois (déclaré)",
+    "Zéro salarié, zéro investisseur",
+    "Il lance beaucoup de petits produits et ne garde que ceux qui prennent.",
+    "Multiplie les essais, coupe vite.",
+    "https://indiemakerlist.com/p/pieter-levels/"
+   ],
+   [
+    "Marc Lou",
+    "ShipFast",
+    "Plus de 125 k$ par mois (déclaré)",
+    "Un Français parti de 4 $ de ventes",
+    "Il vend aux créateurs d’applis de quoi démarrer plus vite, et raconte tout en public.",
+    "Vends des pelles aux chercheurs d’or.",
+    "https://www.didon.app/blog/famous-indie-founders"
+   ],
+   [
+    "Iuliia Shnai",
+    "Papermark",
+    "4 M$ de revenus annuels à deux",
+    "Autofinancé",
+    "Une alternative libre à un outil cher que les entreprises payaient déjà.",
+    "Refais en mieux un produit déjà acheté.",
+    "https://getleadwave.io/blog/saas-indie-hackers"
+   ]
+  ],
+  "Les géants": [
+   [
+    "Elon Musk",
+    "Tesla, SpaceX",
+    "890 Md$",
+    "1er mondial",
+    "Presque tout son patrimoine est en parts de ses propres entreprises.",
+    "La richesse vient de ce que tu possèdes.",
+    "https://www.forbes.com.au/news/billionaires/top-10-richest-people-in-world/"
+   ],
+   [
+    "Jeff Bezos",
+    "Amazon",
+    "377 Md$",
+    "2e",
+    "Des livres d’abord, puis tout le reste, une fois la machine rodée.",
+    "Commence par une seule catégorie.",
+    "https://www.forbes.com.au/news/billionaires/top-10-richest-people-in-world/"
+   ],
+   [
+    "Larry Page et Sergey Brin",
+    "Google",
+    "244 et 225 Md$",
+    "3e et 4e",
+    "Un projet d’étudiants qui trouvait mieux que les autres.",
+    "Sois dix fois meilleur sur un point.",
+    "https://businessdor.com/richest-people-in-the-world-december-2026/"
+   ],
+   [
+    "Mark Zuckerberg",
+    "Meta",
+    "218 Md$",
+    "5e",
+    "Un campus, puis les suivants, puis le monde.",
+    "Domine un petit cercle avant d’élargir.",
+    "https://businessdor.com/richest-people-in-the-world-december-2026/"
+   ]
+  ]
+ },
+ "niches": [
+  [
+   "IA pour petites entreprises",
+   "Intégrer l’IA chez un artisan, un cabinet, un commerce",
+   "Les patrons en entendent parler partout mais n’ont pas le temps de s’y mettre.",
+   5,
+   2,
+   "Automatise une tâche gratuitement pour un commerçant de ton quartier."
+  ],
+  [
+   "Cybersécurité des TPE",
+   "Audit, sauvegarde, formation au phishing",
+   "Les cyberattaques font la une jusque dans les supermarchés, et les petits ne sont pas équipés.",
+   5,
+   4,
+   "Propose un diagnostic de 30 minutes à cinq entreprises."
+  ],
+  [
+   "Services aux seniors",
+   "Aide numérique, papiers, accompagnement",
+   "La population vieillit et tout passe en ligne. Demande locale et fidèle.",
+   4,
+   1,
+   "Affiche une heure d’aide numérique à la mairie ou à la pharmacie."
+  ],
+  [
+   "Seconde main et réparation",
+   "Remise en état, revente spécialisée",
+   "La Fevad estime qu’un tiers des transactions en ligne touche à l’occasion ou au reconditionné.",
+   5,
+   2,
+   "Achète, répare et revends trois objets d’une seule catégorie."
+  ],
+  [
+   "Vente en direct et TikTok Shop",
+   "Boutique, affiliation, animation de lives",
+   "De 16 500 à plus de 33 000 vendeurs français en six mois.",
+   5,
+   2,
+   "Publie dix vidéos sur un seul produit avant d’acheter du stock."
+  ],
+  [
+   "Services aux créateurs",
+   "Montage, miniatures, gestion de chaîne",
+   "Des millions de personnes deviennent des médias et manquent de temps.",
+   4,
+   1,
+   "Remonte une vidéo d’un créateur et envoie-la-lui."
+  ],
+  [
+   "Rénovation énergétique",
+   "Conseil, dossiers d’aides, pose",
+   "L’énergie chère pousse à isoler, et les dossiers découragent.",
+   4,
+   4,
+   "Interroge trois artisans sur ce qui leur fait perdre des chantiers."
+  ],
+  [
+   "Robots et maintenance",
+   "Réparer et entretenir robots et drones",
+   "Les investisseurs y mettent beaucoup d’argent, il faudra des mains pour suivre.",
+   4,
+   4,
+   "Repère les entreprises déjà équipées près de chez toi."
+  ],
+  [
+   "Outils pour un seul métier",
+   "Un mini logiciel pour un métier précis",
+   "Créer une appli coûte bien moins cher, les niches minuscules deviennent rentables.",
+   5,
+   3,
+   "Demande à dix pros quel tableau ils détestent remplir."
+  ],
+  [
+   "Reprise de petites entreprises",
+   "Racheter à un patron qui part à la retraite",
+   "Beaucoup de dirigeants approchent de la retraite, parfois sans repreneur.",
+   3,
+   5,
+   "Parle à un conseiller transmission de ta CCI."
+  ]
+ ],
+ "modeles": [
+  [
+   "E-commerce de marque",
+   3,
+   3,
+   "Vendre son produit sur sa boutique",
+   "La publicité qui mange la marge",
+   "Prévends avant de fabriquer"
+  ],
+  [
+   "Dropshipping",
+   2,
+   4,
+   "Vendre sans stock, le fournisseur expédie",
+   "Marges fines, délais, concurrence",
+   "Teste une page et dix vidéos"
+  ],
+  [
+   "Impression à la demande",
+   1,
+   2,
+   "Designs imprimés à la commande",
+   "Se démarquer",
+   "Cinq designs pour une seule passion"
+  ],
+  [
+   "TikTok Shop, affiliation",
+   1,
+   3,
+   "Commission sur les ventes de tes vidéos",
+   "Dépendre d’un algorithme",
+   "Dix vidéos, un seul produit"
+  ],
+  [
+   "Freelance",
+   1,
+   1,
+   "Vendre une compétence",
+   "Échanger du temps contre de l’argent",
+   "Trois messages personnalisés par jour"
+  ],
+  [
+   "Agence",
+   1,
+   3,
+   "Produire pour des clients réguliers",
+   "Recruter et garder les clients",
+   "Un seul service, un seul type de client"
+  ],
+  [
+   "Logiciel par abonnement",
+   2,
+   4,
+   "Un outil payé chaque mois",
+   "Construire sans client",
+   "Vends la maquette d’abord"
+  ],
+  [
+   "Produits numériques",
+   1,
+   2,
+   "Modèles, guides, fiches, presets",
+   "Être invisible",
+   "Un modèle utile offert contre un e-mail"
+  ],
+  [
+   "Formation",
+   1,
+   3,
+   "Transmettre ce que tu sais faire",
+   "Promettre ce que tu n’as pas fait",
+   "Un atelier en direct pour cinq personnes"
+  ],
+  [
+   "Contenu et newsletter",
+   1,
+   4,
+   "Publicité, partenariats, abonnements",
+   "C’est long",
+   "Un sujet, un jour fixe, douze semaines"
+  ],
+  [
+   "Place de marché",
+   3,
+   5,
+   "Commission entre acheteurs et vendeurs",
+   "Attirer les deux côtés à la fois",
+   "Fais la mise en relation à la main"
+  ],
+  [
+   "Contenu UGC pour marques",
+   1,
+   2,
+   "Filmer des vidéos pour les marques",
+   "Droits et tarifs mal cadrés",
+   "Trois exemples dans un portfolio"
+  ]
+ ],
+ "ecom": [
+  [
+   "196,4 Md€",
+   "vendus en ligne en France en 2025, +7 %"
+  ],
+  [
+   "+6,6 %",
+   "de croissance au premier semestre 2026"
+  ],
+  [
+   "33 000",
+   "vendeurs français sur TikTok Shop en mars 2026"
+  ],
+  [
+   "9 %",
+   "de commission TikTok Shop, contre 5 % avant janvier"
+  ]
+ ],
+ "ecomSrc": [
+  [
+   "Fevad",
+   "https://clickycommerce.fr/dossiers/commerce-electronique-france-2025"
+  ],
+  [
+   "TikTok Shop",
+   "https://www.zlio.net/business-modeles-economiques/social-commerce-modele-economique-ecommerce/"
+  ]
+ ],
+ "idees": [
+  [
+   "Le répondeur intelligent des artisans",
+   "IA",
+   "Un assistant qui répond, qualifie et prend rendez-vous quand l’artisan est sur un chantier.",
+   "Appelle dix plombiers et compte combien décrochent."
+  ],
+  [
+   "Fiches de révision par abonnement",
+   "En ligne",
+   "Des fiches claires par matière, envoyées chaque semaine avant les contrôles.",
+   "Offre trois fiches à une classe et demande qui paierait."
+  ],
+  [
+   "Le grand ménage numérique",
+   "Local",
+   "Trier photos, mots de passe et sauvegardes d’une famille en un après-midi.",
+   "Fais-le chez un proche et chronomètre."
+  ],
+  [
+   "Photos produits pour petites boutiques",
+   "Local",
+   "Vingt photos propres en deux heures, avec un simple téléphone et une boîte à lumière.",
+   "Refais gratuitement les photos d’une boutique."
+  ],
+  [
+   "Reconditionneur d’une seule chose",
+   "E-commerce",
+   "Trottinettes, consoles ou machines à café : une catégorie, une réputation.",
+   "Répare un modèle et compare le prix de revente."
+  ],
+  [
+   "Le montage en 24 heures",
+   "En ligne",
+   "Un créateur envoie ses rushs le soir et reçoit trois vidéos courtes le lendemain.",
+   "Contacte cinq créateurs de 5 000 à 50 000 abonnés."
+  ],
+  [
+   "Veille d’aides publiques",
+   "IA",
+   "Une alerte quand une aide correspond à l’entreprise du client.",
+   "Trouve à la main trois aides pour un commerçant."
+  ],
+  [
+   "Boîte du nouveau locataire",
+   "E-commerce",
+   "Tout le nécessaire du premier jour, livré à l’adresse du logement.",
+   "Propose-la à deux agences immobilières."
+  ],
+  [
+   "Menus traduits et photographiés",
+   "Local",
+   "Les restaurants touristiques ont souvent des menus illisibles à l’étranger.",
+   "Refais un menu et montre-le au patron."
+  ],
+  [
+   "Tableau de bord pour indépendants",
+   "En ligne",
+   "Chiffre d’affaires, cotisations et plafond au même endroit.",
+   "Vends d’abord un simple modèle de tableur."
+  ],
+  [
+   "Location d’objets entre voisins",
+   "Local",
+   "Perceuse, tente, vidéoprojecteur : louer plutôt qu’acheter.",
+   "Teste avec dix objets et un groupe de messagerie."
+  ],
+  [
+   "Audit de fiche Google",
+   "Local",
+   "Photos, horaires, avis : remettre à niveau la vitrine locale d’un commerce.",
+   "Montre l’avant et l’après sur une seule fiche."
+  ],
+  [
+   "Cours de drone et prises de vue",
+   "Local",
+   "Toitures, mariages, immobilier : une compétence, plusieurs clients.",
+   "Renseigne-toi sur la réglementation, puis filme un bien."
+  ],
+  [
+   "Kits de passion",
+   "E-commerce",
+   "Tout pour débuter une passion précise sans se tromper d’achat.",
+   "Vends dix kits avant de commander du stock."
+  ],
+  [
+   "Traducteur de jargon",
+   "IA",
+   "Courriers administratifs et contrats expliqués en français simple.",
+   "Reformule dix courriers pour des proches."
+  ],
+  [
+   "Son et habillage pour podcasts",
+   "En ligne",
+   "Génériques, jingles et nettoyage audio au forfait.",
+   "Nettoie un épisode et envoie l’avant-après."
+  ],
+  [
+   "Réparation à domicile de vélos",
+   "Local",
+   "L’atelier vient au bureau ou à l’école.",
+   "Une matinée devant une entreprise."
+  ],
+  [
+   "Mini-appli sur mesure",
+   "IA",
+   "Une petite appli qui règle un seul problème d’une association ou d’un club.",
+   "Demande au club quel papier lui fait perdre du temps."
+  ]
+ ]
+}

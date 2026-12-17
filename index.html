@@ -13,7 +13,8 @@
 <meta name="apple-mobile-web-app-title" content="mind">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=8">
+<link rel="stylesheet" href="app.css?v=9">
+<link rel="stylesheet" href="pulse.css?v=9">
 </head>
 <body>
 <canvas id="space" aria-label="Univers des notes"></canvas>
@@ -23,6 +24,7 @@
     <button class="rb" data-cmd="explorer" title="Explorateur de fichiers" data-ic="files"></button>
     <button class="rb" data-cmd="search" title="Rechercher" data-ic="search"></button>
     <button class="rb" data-cmd="universe" title="Univers" data-ic="orbit"></button>
+    <button class="rb" data-cmd="pulse" title="Pulse, le poste de pilotage business" data-ic="pulse"></button>
     <button class="rb" data-cmd="daily" title="Note du jour" data-ic="calendar"></button>
     <button class="rb" data-cmd="new" title="Nouvelle note" data-ic="filePlus"></button>
     <button class="rb" data-cmd="palette" title="Palette de commandes" data-ic="command"></button>
@@ -113,6 +115,7 @@ window.addEventListener('unhandledrejection',function(e){show('Erreur : '+(e.rea
 setTimeout(function(){if(!window.__neb)show('Le script de l’appli ne s’est pas lancé. Ferme l’appli complètement puis rouvre-la.');},5000);
 })();
 </script>
-<script src="app.js?v=8"></script>
+<script src="pulse.js?v=9"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>

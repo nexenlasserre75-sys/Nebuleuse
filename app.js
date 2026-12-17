@@ -7,6 +7,7 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 
 /* ---------- icons (lucide) ---------- */
 const IC = {
+  pulse:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',
   files:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8"/>',
   search:'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
   orbit:'<circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M10.4 21.9a10 10 0 0 0 9.94-15.07M13.6 2.1A10 10 0 0 0 3.66 17.17"/>',
@@ -758,7 +759,7 @@ function renderSide() {
   const side = $('#side'); side.hidden = !ui.side;
   $('#scrim').hidden = !(ui.side && W <= 900);
   document.querySelectorAll('[data-stab]').forEach(b => b.classList.toggle('on', b.dataset.stab === ui.stab));
-  document.querySelectorAll('.rb[data-cmd]').forEach(b => b.classList.toggle('on', (b.dataset.cmd === 'explorer' && ui.side && ui.stab === 'files') || (b.dataset.cmd === 'search' && ui.side && ui.stab === 'search') || (b.dataset.cmd === 'universe' && !current)));
+  document.querySelectorAll('.rb[data-cmd]').forEach(b => b.classList.toggle('on', (b.dataset.cmd === 'explorer' && ui.side && ui.stab === 'files') || (b.dataset.cmd === 'search' && ui.side && ui.stab === 'search') || (b.dataset.cmd === 'universe' && !current && !document.getElementById('pulse')) || (b.dataset.cmd === 'pulse' && !!document.getElementById('pulse'))));
   $('#hud').style.left = ui.side && W > 900 ? 'calc(328px + var(--sal))' : '';
   if (!ui.side) return;
   $('#sideActions').hidden = ui.stab !== 'files'; $('#sideSearch').hidden = ui.stab !== 'search';
@@ -869,6 +870,7 @@ let pal = {mode: 'switch', items: [], i: 0};
 const COMMANDS = [
   {t: 'Créer une nouvelle note', k: 'Ctrl+N', run: () => createNote({folder: current ? folderOf(current) : ''})},
   {t: 'Ouvrir la note du jour', run: dailyNote},
+  {t: 'Ouvrir Pulse, le poste de pilotage business', run: () => window.MindPulse && MindPulse.open()},
   {t: 'Aller à un fichier', k: 'Ctrl+O', run: () => setTimeout(() => openPalette('switch'), 0)},
   {t: 'Retour à l’univers', run: () => closeNote()},
   {t: 'Basculer lecture / édition', k: 'Ctrl+E', run: toggleMode},
@@ -942,7 +944,7 @@ document.addEventListener('click', e => {
   const cmd = t.closest('[data-cmd]');
   if (cmd) { const c = cmd.dataset.cmd; const r = cmd.getBoundingClientRect();
     ({explorer: () => ui.side && ui.stab === 'files' ? closeSide() : openSide('files'), search: () => ui.side && ui.stab === 'search' ? closeSide() : openSide('search'),
-      universe: () => { closeNote(); recenter(); }, daily: dailyNote, new: () => createNote({folder: current ? folderOf(current) : ''}), palette: () => openPalette('cmd'),
+      universe: () => { closeNote(); recenter(); }, pulse: () => window.MindPulse && MindPulse.toggle(), daily: dailyNote, new: () => createNote({folder: current ? folderOf(current) : ''}), palette: () => openPalette('cmd'),
       sync: () => sync(true), settings: openSettings, closeSide, newFolder: () => newFolder(), sort: () => { ui.sort = ui.sort === 'name' ? 'recent' : 'name'; saveUi(); renderSide(); toast(ui.sort === 'name' ? 'Tri par nom' : 'Tri par date de modification'); },
       collapse: () => { ui.collapsed = allFolders(); saveUi(); renderSide(); }, zoomIn: () => { cam.goal = null; cam.dist = clamp(cam.dist * .75, 60, 6000); }, zoomOut: () => { cam.goal = null; cam.dist = clamp(cam.dist * 1.33, 60, 6000); },
       recenter, spin: () => { ui.spin = !ui.spin; saveUi(); cmd.classList.toggle('on', ui.spin); }, closeNote, mode: toggleMode, more: () => noteMenu(r.left - 160, r.bottom + 4)}[c] || (() => {}))();
@@ -989,5 +991,5 @@ $('#vaultName').textContent = cfg.repo || 'Mon coffre';
   sync();
 })();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__neb = {notes, sync, invalidate, refreshAll, cam};
+window.__neb = {createNote, toast, notes, sync, invalidate, refreshAll, cam};
 }
