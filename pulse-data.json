@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-17T15:10:00+01:00",
+ "maj": "2026-12-18T06:46:39+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
-  "L’information et communication est le secteur qui accélère le plus : +41,5 % sur douze mois à fin septembre.",
-  "La Banque centrale européenne vient de relever son taux de dépôt à 2,75 % : emprunter coûte plus cher, démarrer léger devient un avantage."
+  "Après la Banque centrale européenne hier, celle du Japon relève son taux à 1,5 % : l’argent emprunté coûte plus cher, mieux vaut démarrer avec peu de frais.",
+  "Bruxelles inflige 1,91 milliard d’euros d’amende à TikTok et lui demande de revoir ses fonctions addictives : si tu vends là-bas, ne dépends pas d’une seule plateforme."
  ],
  "kpi": [
   {
@@ -438,14 +438,6 @@
    "15 déc."
   ],
   [
-   "Irregular",
-   200,
-   "M$",
-   "Tests de sécurité des modèles d’IA",
-   "Israël",
-   "15 déc."
-  ],
-  [
    "Goodfire",
    200,
    "M$",
@@ -462,6 +454,14 @@
    "15 déc."
   ],
   [
+   "All Purpose",
+   180,
+   "M$",
+   "Recherche et déploiement d’IA",
+   "",
+   "15 déc."
+  ],
+  [
    "Terray Therapeutics",
    157,
    "M$",
@@ -470,19 +470,19 @@
    "16 déc."
   ],
   [
-   "Doppel",
-   150,
-   "M$",
-   "Contre l’usurpation d’identité",
-   "États-Unis",
+   "Calcore",
+   31,
+   "M€",
+   "Centres de données pour l’IA",
+   "",
    "15 déc."
   ],
   [
-   "AI Clearing",
-   32,
-   "M$",
-   "Suivi de chantiers énergétiques par IA",
-   "États-Unis",
+   "Sibill",
+   25.6,
+   "M€",
+   "Comptabilité et trésorerie des PME",
+   "",
    "15 déc."
   ]
  ],
@@ -530,6 +530,18 @@
  ],
  "actus": [
   [
+   "Le Japon porte son taux directeur à 1,5 %, un sommet depuis 1995",
+   "Bloomberg via Swissinfo",
+   "18 déc., 04:03",
+   "https://www.swissinfo.ch/eng/asian-stocks-rise,-yen-pares-gain-as-boj-hikes:-markets-wrap/92564074"
+  ],
+  [
+   "TikTok : 1,91 milliard d’euros d’amende et des fonctions addictives à revoir",
+   "Euronews",
+   "17 déc.",
+   "https://fr.euronews.com/2026/12/17/bruxelles-inflige-191-milliard-damende-a-tiktok-et-impose-la-refonte-de-ses-fonctions-addi"
+  ],
+  [
    "La BCE relève ses taux pour la troisième fois de l’année",
    "Reuters",
    "17 déc., 14:57",
@@ -542,28 +554,16 @@
    "https://www.lesaffaires.com/bourse/actualites-boursieres/les-nouvelles-financieres-du-jeudi-17-decembre"
   ],
   [
-   "AppLovin met 1,5 milliard de dollars sur la table pour Criteo",
-   "AFP",
-   "17 déc., 08:05",
-   "https://www.boursorama.com/actualite-economique/"
-  ],
-  [
-   "Amendes de l’Union européenne : le palmarès des géants de la tech",
-   "Boursorama",
-   "17 déc., 14:41",
-   "https://www.boursorama.com/actualite-economique/actualites/tiktok-google-apple-les-plus-grosses-amendes-de-l-ue-contre-les-mastodontes-de-la-tech-08fc1e1db8ac7a31885bba70ffe9cf8b"
+   "Chômage américain : les inscriptions au plus bas depuis 57 ans",
+   "Reuters",
+   "17 déc., 14:39",
+   "https://www.boursorama.com/actualite-economique/actualites/les-demandes-hebdomadaires-d-allocations-chomage-aux-etats-unis-tombent-a-leur-plus-bas-niveau-depuis-plus-de-57-ans-79e83f7325f6d489cd96513362422aae"
   ],
   [
    "États-Unis : les prix des importations montent, contre toute attente",
    "Reuters",
    "17 déc., 14:58",
    "https://www.boursorama.com/actualite-economique/actualites/les-prix-a-l-importation-aux-etats-unis-ont-augmente-de-maniere-inattendue-en-novembre-e5c926ae1ac28ade235e4785450921f2"
-  ],
-  [
-   "Chômage américain : les inscriptions au plus bas depuis 57 ans",
-   "Reuters",
-   "17 déc., 14:39",
-   "https://www.boursorama.com/actualite-economique/actualites/les-demandes-hebdomadaires-d-allocations-chomage-aux-etats-unis-tombent-a-leur-plus-bas-niveau-depuis-plus-de-57-ans-79e83f7325f6d489cd96513362422aae"
   ],
   [
    "Charbon : la consommation mondiale bat un record en 2026",
@@ -574,14 +574,19 @@
  ],
  "agenda": [
   [
-   "2026-12-17",
-   "14:15",
-   "La BCE passe son taux de dépôt à 2,75 %"
+   "2026-12-18",
+   "08:45",
+   "Insee : créations d’entreprises en France, chiffres de novembre"
   ],
   [
-   "2026-12-17",
-   "soir",
-   "Résultats de Micron et de Nike"
+   "2026-12-18",
+   "08:45",
+   "Insee : ventes du commerce en octobre"
+  ],
+  [
+   "2026-12-18",
+   "12:00",
+   "Insee : prix des logements au 3e trimestre"
   ],
   [
    "2027-01-13",
@@ -1234,5 +1239,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "Startup Stash, 15 et 16 décembre"
+ "leveesSrc": "Startup Stash et Presspool, 15 et 16 décembre"
 }
