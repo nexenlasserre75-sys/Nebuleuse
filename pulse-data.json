@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-19T06:45:01+01:00",
+ "maj": "2026-12-20T06:45:51+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
   "La Banque de France ne prévoit plus que 0,2 % de croissance en 2026 et 0,5 % en 2027 : les clients compteront leurs sous, teste ton idée avant d’investir.",
-  "Les banques centrales d’Europe et du Japon ont relevé leurs taux cette semaine : emprunter coûte plus cher, mieux vaut démarrer avec peu de frais."
+  "Bouygues, Free et Orange ont signé le rachat de SFR pour 20,35 milliards d’euros : si tu te lances, compare les forfaits et évite les longs engagements."
  ],
  "kpi": [
   {
@@ -406,6 +406,14 @@
  ],
  "levees": [
   [
+   "Airfield Bio",
+   285,
+   "M$",
+   "Jeune entreprise de biotechnologie",
+   "États-Unis",
+   "17 déc."
+  ],
+  [
    "Databricks",
    4000,
    "M$",
@@ -430,19 +438,19 @@
    "16 déc."
   ],
   [
-   "Airfield Bio",
-   285,
-   "M$",
-   "Jeune entreprise de biotechnologie",
-   "États-Unis",
-   "17 déc."
-  ],
-  [
    "Halter",
    255,
    "M$",
    "Colliers solaires qui remplacent les clôtures",
-   "",
+   "Nouvelle-Zélande",
+   "15 déc."
+  ],
+  [
+   "Irregular",
+   200,
+   "M$",
+   "Tests de sécurité des IA",
+   "Israël",
    "15 déc."
   ],
   [
@@ -454,39 +462,39 @@
    "15 déc."
   ],
   [
-   "SHINE Technologies",
-   187,
+   "Doppel",
+   150,
    "M$",
-   "Fusion et isotopes médicaux",
+   "Défense contre les arnaques par IA",
    "États-Unis",
    "15 déc."
   ],
   [
-   "Terray Therapeutics",
-   157,
+   "Monzo",
+   500,
    "M$",
-   "Découverte de médicaments",
-   "États-Unis",
-   "16 déc."
+   "Banque en ligne",
+   "Royaume-Uni",
+   "14 déc."
   ],
   [
-   "Polyphron",
-   82,
+   "Antares",
+   465,
    "M$",
-   "Jeune entreprise de biotechnologie",
+   "Petits réacteurs nucléaires",
    "États-Unis",
-   "16 déc."
-  ],
-  [
-   "Westmag",
-   80,
-   "M$",
-   "Jeune entreprise de fabrication industrielle",
-   "États-Unis",
-   "15 déc."
+   "14 déc."
   ]
  ],
  "leveesFr": [
+  [
+   "Calcore",
+   36.3,
+   "M$",
+   "Centres de données pour l’IA",
+   "France",
+   "15 déc."
+  ],
   [
    "Hestia",
    100,
@@ -504,14 +512,6 @@
    "10 déc."
   ],
   [
-   "Fundora",
-   10,
-   "M€",
-   "",
-   "France",
-   "4 déc."
-  ],
-  [
    "VALUSED",
    2.5,
    "M€",
@@ -520,50 +520,58 @@
    "10 déc."
   ],
   [
-   "Casawatt",
-   1.5,
+   "Fundora",
+   10,
    "M€",
-   "",
+   "Investir dans des entreprises non cotées",
    "France",
-   "8 déc."
+   "4 déc."
+  ],
+  [
+   "Quandela",
+   130,
+   "M€",
+   "Ordinateurs quantiques à base de lumière",
+   "France",
+   "1 déc."
   ]
  ],
  "actus": [
   [
-   "France : la croissance prévue tombe à 0,2 % en 2026 et 0,5 % en 2027",
-   "Reuters",
-   "18 déc., 08:02",
-   "https://www.boursorama.com/actualite-economique/actualites/la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-7ef2d564467b362a16163916f99d8450"
+   "Télécoms : Bouygues, Free et Orange signent le rachat de SFR pour 20,35 Md€",
+   "Échos Plus",
+   "19 déc.",
+   "https://echosplus.com/2026/12/19/rachat-de-sfr-bouygues-free-et-orange-signent-un-accord-a-2035-milliards-deuros/"
   ],
   [
-   "France : les budgets 2027 sont votés, ce que changent les textes",
-   "AFP",
-   "18 déc., 22:33",
-   "https://www.boursorama.com/actualite-economique/actualites/budgets-2027-les-grandes-mesures-des-textes-adoptes-936a6fb4fac28d942098d755a8f116ce"
-  ],
-  [
-   "Créations d’entreprises : nouvelle baisse en novembre, mais le commerce tire l’année",
-   "Économie Matin",
-   "18 déc.",
-   "https://www.economiematin.fr/creations-entreprises-novembre-2026-commerce-insee-311"
-  ],
-  [
-   "Bourse américaine : la tech tire l’indice S&P 500 en 2026, même si Nvidia pèse",
+   "France : les deux budgets votés, quelle suite pour le gouvernement Lecornu ?",
    "Boursorama",
-   "18 déc., 18:06",
-   "https://www.boursorama.com/bourse/actualites/le-secteur-technologique-porte-le-s-p-500-en-2026-malgre-le-poids-de-nvidia-1b34496061446568b35afaff91059e5b"
+   "19 déc., 10:09",
+   "https://www.boursorama.com/actualite-economique/actualites/lecornu-deux-budgets-et-apres-0364b85cf0fdb1bb9296165231eb3887"
   ],
   [
-   "Safran s’allie à Theon dans les systèmes de vision électro-optiques",
-   "GlobeNewswire (communiqué)",
-   "18 déc.",
-   "https://www.globenewswire.com/news-release/2026/12/18/3424602/0/en/safran-and-theon-join-forces-in-electro-optical-gimbals-for-all-platforms.html"
+   "Serbie : les États-Unis relient une explosion à la Russie, selon le New York Times",
+   "Boursorama",
+   "19 déc., 21:36",
+   "https://www.boursorama.com/actualite-economique/actualites/le-renseignement-americain-lie-la-russie-a-l-explosion-en-serbie-rapporte-le-nyt-9171fc0f3f88dc39b4b98504ac50a4ca"
   ],
   [
-   "Le Japon porte son taux directeur à 1,5 %, un sommet depuis 1995",
-   "Bloomberg via Swissinfo",
-   "18 déc., 04:03",
-   "https://www.swissinfo.ch/eng/asian-stocks-rise,-yen-pares-gain-as-boj-hikes:-markets-wrap/92564074"
+   "Pétrole : Washington prolonge au 23 janvier les discussions sur les actifs de Lukoil",
+   "News for Agent",
+   "19 déc., 05:53",
+   "https://newsforagent.com/news/2026-12-19/lukoil-us-extension-asset-negotiations"
+  ],
+  [
+   "IA : Amazon ajoute à son cloud le modèle GLM 5.4 de Z.ai, payé à l’usage",
+   "News for Agent",
+   "19 déc., 01:20",
+   "https://newsforagent.com/news/2026-12-19/zai-glm-5-4-amazon-bedrock"
+  ],
+  [
+   "Cuba : l’économie recule plus fort qu’au temps du Covid, sous pression américaine",
+   "Boursorama",
+   "19 déc., 00:40",
+   "https://www.boursorama.com/actualite-economique/actualites/cuba-sous-pression-americaine-un-recul-economique-pire-que-pendant-le-covid-6756a2662d286922a8c19a0c4d7f30b9"
   ]
  ],
  "agenda": [
@@ -1223,5 +1231,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "Fundz, Startup Stash et Presspool, du 15 au 17 décembre"
+ "leveesSrc": "Startups Raised, Fundz et Startup Stash, du 14 au 17 décembre"
 }
