@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-20T06:45:51+01:00",
+ "maj": "2026-12-21T06:55:00+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
-  "La Banque de France ne prévoit plus que 0,2 % de croissance en 2026 et 0,5 % en 2027 : les clients compteront leurs sous, teste ton idée avant d’investir.",
-  "Bouygues, Free et Orange ont signé le rachat de SFR pour 20,35 milliards d’euros : si tu te lances, compare les forfaits et évite les longs engagements."
+  "EDF confie à Vinci, Bouygues et Eiffage le génie civil de six réacteurs EPR2 : des années de chantier, donc du travail en sous-traitance pour les PME du bâtiment.",
+  "Semaine de Noël calme sur les marchés : profite de ce temps mort pour préparer ton plan de janvier et contacter tes premiers clients."
  ],
  "kpi": [
   {
@@ -409,81 +409,65 @@
    "Airfield Bio",
    285,
    "M$",
-   "Jeune entreprise de biotechnologie",
+   "Médicament contre l’asthme et la BPCO",
    "États-Unis",
    "17 déc."
   ],
   [
-   "Databricks",
-   4000,
+   "Ellipsis Health",
+   70,
    "M$",
-   "Données et IA pour les entreprises",
+   "IA vocale pour le suivi des patients",
    "États-Unis",
-   "16 déc."
+   "17 déc."
   ],
   [
-   "Ramp",
-   3000,
+   "Avla",
+   47,
    "M$",
-   "Cartes et gestion des dépenses",
+   "Assurance pour les entreprises",
+   "Chili",
+   "17 déc."
+  ],
+  [
+   "Kira",
+   35,
+   "M$",
+   "IA pour l’école et les devoirs",
    "États-Unis",
-   "16 déc."
+   "17 déc."
   ],
   [
-   "Cyera",
-   1000,
+   "Sugar.fit",
+   17,
    "M$",
-   "Protection des données",
-   "Israël",
-   "16 déc."
+   "Suivi en ligne du diabète",
+   "Inde",
+   "18 déc."
   ],
   [
-   "Halter",
-   255,
+   "Vertical",
+   15,
    "M$",
-   "Colliers solaires qui remplacent les clôtures",
-   "Nouvelle-Zélande",
-   "15 déc."
-  ],
-  [
-   "Irregular",
-   200,
-   "M$",
-   "Tests de sécurité des IA",
-   "Israël",
-   "15 déc."
-  ],
-  [
-   "Goodfire",
-   200,
-   "M$",
-   "Comprendre l’intérieur des IA",
-   "États-Unis",
-   "15 déc."
-  ],
-  [
-   "Doppel",
-   150,
-   "M$",
-   "Défense contre les arnaques par IA",
-   "États-Unis",
-   "15 déc."
-  ],
-  [
-   "Monzo",
-   500,
-   "M$",
-   "Banque en ligne",
+   "IA pour concevoir et simuler des pièces",
    "Royaume-Uni",
-   "14 déc."
+   "17 déc."
   ],
   [
-   "Antares",
-   465,
+   "Bean",
+   15,
    "M$",
-   "Petits réacteurs nucléaires",
+   "Soins en ligne contre l’obésité infantile",
    "États-Unis",
-   "14 déc."
+   "17 déc."
+  ],
+  [
+   "Artly",
+   8.8,
+   "M$",
+   "Robots qui servent le café",
+   "États-Unis",
+   "17 déc."
   ]
  ],
  "leveesFr": [
@@ -494,6 +478,14 @@
    "Centres de données pour l’IA",
    "France",
    "15 déc."
+  ],
+  [
+   "Gojiberry",
+   4,
+   "M$",
+   "Automatiser la prospection commerciale",
+   "France",
+   "10 déc."
   ],
   [
    "Hestia",
@@ -526,17 +518,39 @@
    "Investir dans des entreprises non cotées",
    "France",
    "4 déc."
-  ],
-  [
-   "Quandela",
-   130,
-   "M€",
-   "Ordinateurs quantiques à base de lumière",
-   "France",
-   "1 déc."
   ]
  ],
  "actus": [
+  [
+   "Nucléaire : EDF confie à Vinci, Bouygues et Eiffage le génie civil de six réacteurs EPR2",
+   "EDF",
+   "18 déc.",
+   "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france"
+  ],
+  [
+   "Défense : Safran s’associe à Theon pour produire des viseurs optiques et infrarouges",
+   "Boursorama",
+   "21 déc., 06:00",
+   "https://boursorama.com/bourse/actualites/les-valeurs-a-suivre-a-paris-et-en-europe-ce71b51f09024c0e4215da148ddb1b27"
+  ],
+  [
+   "Industrie : Alstom et Rheinmetall trouvent un accord sur l’usine d’Alstom à Kassel",
+   "Boursorama",
+   "21 déc., 06:00",
+   "https://boursorama.com/bourse/actualites/les-valeurs-a-suivre-a-paris-et-en-europe-ce71b51f09024c0e4215da148ddb1b27"
+  ],
+  [
+   "Semaine de Noël : inflation américaine mercredi, Bourses fermées vendredi",
+   "Boursorama",
+   "21 déc., 06:00",
+   "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-21-decembre-51847fd5822a1b690786997a160eeba9"
+  ],
+  [
+   "Startups : dix levées en un jour pour près de 493 M$, dont 285 M$ pour Airfield Bio",
+   "TechStartups",
+   "18 déc.",
+   "https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more"
+  ],
   [
    "Télécoms : Bouygues, Free et Orange signent le rachat de SFR pour 20,35 Md€",
    "Échos Plus",
@@ -544,37 +558,28 @@
    "https://echosplus.com/2026/12/19/rachat-de-sfr-bouygues-free-et-orange-signent-un-accord-a-2035-milliards-deuros/"
   ],
   [
-   "France : les deux budgets votés, quelle suite pour le gouvernement Lecornu ?",
-   "Boursorama",
-   "19 déc., 10:09",
-   "https://www.boursorama.com/actualite-economique/actualites/lecornu-deux-budgets-et-apres-0364b85cf0fdb1bb9296165231eb3887"
-  ],
-  [
-   "Serbie : les États-Unis relient une explosion à la Russie, selon le New York Times",
-   "Boursorama",
-   "19 déc., 21:36",
-   "https://www.boursorama.com/actualite-economique/actualites/le-renseignement-americain-lie-la-russie-a-l-explosion-en-serbie-rapporte-le-nyt-9171fc0f3f88dc39b4b98504ac50a4ca"
-  ],
-  [
    "Pétrole : Washington prolonge au 23 janvier les discussions sur les actifs de Lukoil",
    "News for Agent",
    "19 déc., 05:53",
    "https://newsforagent.com/news/2026-12-19/lukoil-us-extension-asset-negotiations"
-  ],
-  [
-   "IA : Amazon ajoute à son cloud le modèle GLM 5.4 de Z.ai, payé à l’usage",
-   "News for Agent",
-   "19 déc., 01:20",
-   "https://newsforagent.com/news/2026-12-19/zai-glm-5-4-amazon-bedrock"
-  ],
-  [
-   "Cuba : l’économie recule plus fort qu’au temps du Covid, sous pression américaine",
-   "Boursorama",
-   "19 déc., 00:40",
-   "https://www.boursorama.com/actualite-economique/actualites/cuba-sous-pression-americaine-un-recul-economique-pire-que-pendant-le-covid-6756a2662d286922a8c19a0c4d7f30b9"
   ]
  ],
  "agenda": [
+  [
+   "2026-12-22",
+   "16:00",
+   "États-Unis : moral des consommateurs (Conference Board)"
+  ],
+  [
+   "2026-12-23",
+   "14:30",
+   "États-Unis : inflation PCE de novembre"
+  ],
+  [
+   "2026-12-25",
+   "",
+   "Noël : Bourses européennes et Wall Street fermées"
+  ],
   [
    "2027-01-13",
    "",
@@ -1231,5 +1236,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "Startups Raised, Fundz et Startup Stash, du 14 au 17 décembre"
+ "leveesSrc": "TechStartups, 17 et 18 décembre"
 }
