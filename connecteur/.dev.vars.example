@@ -1,0 +1,4 @@
+# Jeton GitHub limité au dépôt du coffre (Contents : Read and write)
+GITHUB_TOKEN=
+# Clé secrète du connecteur (32 caractères minimum), la même que dans Claude
+CLE_MIND=
