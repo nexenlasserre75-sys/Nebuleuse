@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-21T06:55:00+01:00",
+ "maj": "2026-12-22T06:55:00+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
-  "EDF confie à Vinci, Bouygues et Eiffage le génie civil de six réacteurs EPR2 : des années de chantier, donc du travail en sous-traitance pour les PME du bâtiment.",
-  "Semaine de Noël calme sur les marchés : profite de ce temps mort pour préparer ton plan de janvier et contacter tes premiers clients."
+  "La French Tech a levé plus de 12 milliards d’euros en 2026, un record : l’argent suit surtout l’IA, la santé et la défense.",
+  "Avant Noël, le seul vrai rendez-vous est l’inflation américaine demain : profite du calme pour tester ton idée auprès de cinq clients."
  ],
  "kpi": [
   {
@@ -422,12 +422,36 @@
    "17 déc."
   ],
   [
+   "Skillmatics",
+   65.2,
+   "M$",
+   "Jeux et jouets éducatifs",
+   "Inde",
+   "12-18 déc."
+  ],
+  [
+   "Constl",
+   60,
+   "M$",
+   "Infrastructures numériques",
+   "",
+   "12-18 déc."
+  ],
+  [
    "Avla",
    47,
    "M$",
    "Assurance pour les entreprises",
    "Chili",
    "17 déc."
+  ],
+  [
+   "Prozo",
+   35.7,
+   "M$",
+   "Logistique pour les marques",
+   "Inde",
+   "12-18 déc."
   ],
   [
    "Kira",
@@ -438,12 +462,12 @@
    "17 déc."
   ],
   [
-   "Sugar.fit",
-   17,
+   "Country Delight",
+   25,
    "M$",
-   "Suivi en ligne du diabète",
+   "Lait et courses livrés à domicile",
    "Inde",
-   "18 déc."
+   "12-18 déc."
   ],
   [
    "Vertical",
@@ -454,20 +478,12 @@
    "17 déc."
   ],
   [
-   "Bean",
-   15,
+   "VyomIC",
+   11.5,
    "M$",
-   "Soins en ligne contre l’obésité infantile",
-   "États-Unis",
-   "17 déc."
-  ],
-  [
-   "Artly",
-   8.8,
-   "M$",
-   "Robots qui servent le café",
-   "États-Unis",
-   "17 déc."
+   "Technologies spatiales",
+   "Inde",
+   "12-18 déc."
   ]
  ],
  "leveesFr": [
@@ -480,52 +496,58 @@
    "15 déc."
   ],
   [
-   "Gojiberry",
-   4,
-   "M$",
-   "Automatiser la prospection commerciale",
+   "White Circle",
+   55.3,
+   "M€",
+   "Contrôler et sécuriser l’IA des entreprises",
    "France",
-   "10 déc."
+   "14 déc."
   ],
   [
-   "Hestia",
-   100,
+   "Quobly",
+   25,
    "M€",
-   "Leasing immobilier",
+   "Ordinateur quantique en silicium",
    "France",
-   "10 déc."
+   "14 déc."
   ],
   [
-   "Leopol",
-   53,
+   "Dotfile",
+   11.1,
    "M€",
-   "Application de navigation",
+   "Conformité anti-blanchiment par IA",
    "France",
-   "10 déc."
+   "14 déc."
   ],
   [
-   "VALUSED",
-   2.5,
+   "Blynt",
+   5.5,
    "M€",
-   "Pièces auto de réemploi",
+   "Reconnaissance vocale pour agents IA",
    "France",
-   "10 déc."
+   "14 déc."
   ],
   [
-   "Fundora",
-   10,
+   "Scialytics",
+   5,
    "M€",
-   "Investir dans des entreprises non cotées",
+   "IA qui analyse les vidéos chirurgicales",
    "France",
-   "4 déc."
+   "14 déc."
   ]
  ],
  "actus": [
   [
-   "Nucléaire : EDF confie à Vinci, Bouygues et Eiffage le génie civil de six réacteurs EPR2",
-   "EDF",
-   "18 déc.",
-   "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france"
+   "French Tech : plus de 12 Md€ levés en 2026, un record en hausse de 57 % sur un an",
+   "Europe 1",
+   "20 déc., 08:11",
+   "https://www.europe1.fr/economie/ia-sante-defense-avec-plus-de-12-milliards-deuros-leves-2026-est-une-annee-record-pour-la-french-tech-1261970"
+  ],
+  [
+   "IA : agents autonomes, poussée chinoise et prix en chute, le bilan de l’année en graphiques",
+   "Journal du Net",
+   "21 déc.",
+   "https://www.journaldunet.com/intelligence-artificielle/1560621-ce-que-3-millions-de-milliards-de-tokens-revelent-de-l-ia-en-2026/"
   ],
   [
    "Défense : Safran s’associe à Theon pour produire des viseurs optiques et infrarouges",
@@ -534,34 +556,28 @@
    "https://boursorama.com/bourse/actualites/les-valeurs-a-suivre-a-paris-et-en-europe-ce71b51f09024c0e4215da148ddb1b27"
   ],
   [
-   "Industrie : Alstom et Rheinmetall trouvent un accord sur l’usine d’Alstom à Kassel",
-   "Boursorama",
-   "21 déc., 06:00",
-   "https://boursorama.com/bourse/actualites/les-valeurs-a-suivre-a-paris-et-en-europe-ce71b51f09024c0e4215da148ddb1b27"
-  ],
-  [
-   "Semaine de Noël : inflation américaine mercredi, Bourses fermées vendredi",
-   "Boursorama",
-   "21 déc., 06:00",
-   "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-21-decembre-51847fd5822a1b690786997a160eeba9"
-  ],
-  [
-   "Startups : dix levées en un jour pour près de 493 M$, dont 285 M$ pour Airfield Bio",
-   "TechStartups",
-   "18 déc.",
-   "https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more"
-  ],
-  [
    "Télécoms : Bouygues, Free et Orange signent le rachat de SFR pour 20,35 Md€",
    "Échos Plus",
    "19 déc.",
    "https://echosplus.com/2026/12/19/rachat-de-sfr-bouygues-free-et-orange-signent-un-accord-a-2035-milliards-deuros/"
   ],
   [
-   "Pétrole : Washington prolonge au 23 janvier les discussions sur les actifs de Lukoil",
-   "News for Agent",
-   "19 déc., 05:53",
-   "https://newsforagent.com/news/2026-12-19/lukoil-us-extension-asset-negotiations"
+   "Mistral AI présente deux modèles d’IA ouverts développés avec Nvidia",
+   "Journal du Net",
+   "18 déc.",
+   "https://www.journaldunet.com/intelligence-artificielle/1560651-mistral-ai-devoile-deux-modeles-d-intelligence-artificielle-a-poids-ouverts-avec-nvidia/"
+  ],
+  [
+   "Commerce : Amazon se met à livrer des produits frais en Île-de-France",
+   "Journal du Net",
+   "18 déc.",
+   "https://www.journaldunet.com/retail/1560653-amazon-lance-la-livraison-de-produits-frais-en-ile-de-france/"
+  ],
+  [
+   "Finances publiques : la dette française grimpe à 119,6 % du PIB au troisième trimestre",
+   "Journal du Net",
+   "18 déc.",
+   "https://www.journaldunet.com/business/action-publique/1560677-la-dette-publique-francaise-atteint-119-6-du-pib-au-troisieme-trimestre-2026/"
   ]
  ],
  "agenda": [
@@ -1236,5 +1252,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "TechStartups, 17 et 18 décembre"
+ "leveesSrc": "TechStartups (17 et 18 déc.) et YourStory (12 au 18 déc.)"
 }
