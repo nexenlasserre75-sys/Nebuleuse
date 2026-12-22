@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="mind">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=9">
+<link rel="stylesheet" href="app.css?v=10">
 <link rel="stylesheet" href="pulse.css?v=9">
 </head>
 <body>
@@ -21,9 +21,12 @@
 
 <div id="app">
   <nav class="ribbon" aria-label="Barre d'outils">
+    <button class="rb" data-cmd="home" title="Accueil" data-ic="home"></button>
+    <button class="rb" data-cmd="capture" title="Noter une idée" data-ic="bolt"></button>
     <button class="rb" data-cmd="explorer" title="Explorateur de fichiers" data-ic="files"></button>
     <button class="rb" data-cmd="search" title="Rechercher" data-ic="search"></button>
     <button class="rb" data-cmd="universe" title="Univers" data-ic="orbit"></button>
+    <button class="rb" data-cmd="review" title="Réviser" data-ic="cards"></button>
     <button class="rb" data-cmd="pulse" title="Pulse, le poste de pilotage business" data-ic="pulse"></button>
     <button class="rb" data-cmd="daily" title="Note du jour" data-ic="calendar"></button>
     <button class="rb" data-cmd="new" title="Nouvelle note" data-ic="filePlus"></button>
@@ -46,6 +49,7 @@
       <button class="sa" data-cmd="newFolder" title="Nouveau dossier" data-ic="folderPlus"></button>
       <button class="sa" data-cmd="sort" title="Changer le tri" data-ic="sort"></button>
       <button class="sa" data-cmd="collapse" title="Tout replier" data-ic="collapse"></button>
+      <button class="sa" data-cmd="bin" title="Corbeille" data-ic="trash"></button>
     </div>
     <div class="side-search" id="sideSearch" hidden><input id="sq" type="search" placeholder="Rechercher dans le coffre…" autocomplete="off" spellcheck="false"></div>
     <div class="side-body" id="sideBody"></div>
@@ -58,21 +62,25 @@
       <label class="filter"><span data-ic="search"></span><input id="gfilter" type="search" placeholder="Filtrer l'univers…" autocomplete="off" spellcheck="false"></label>
     </div>
     <div class="hud-ctrl">
+      <button class="hc" id="timeBtn" data-cmd="timeline" title="Ligne du temps" data-ic="clock"></button>
       <button class="hc" data-cmd="zoomIn" title="Zoomer" data-ic="plus"></button>
       <button class="hc" data-cmd="zoomOut" title="Dézoomer" data-ic="minus"></button>
       <button class="hc" data-cmd="recenter" title="Recentrer" data-ic="target"></button>
       <button class="hc" id="spinBtn" data-cmd="spin" title="Rotation automatique" data-ic="rotate"></button>
     </div>
     <div class="legend" id="legend"></div>
+    <div class="tline" id="tline" hidden></div>
     <div class="hint" id="hint">Glisse pour tourner · pince pour zoomer · touche une étoile</div>
   </section>
 
   <div class="preview" id="preview" hidden></div>
+  <section class="panel" id="panel" hidden></section>
 
   <main class="note" id="note" hidden>
     <header class="nh">
       <button class="nb" data-cmd="closeNote" title="Retour à l'univers" data-ic="back"></button>
       <div class="crumbs" id="crumbs"></div>
+      <button class="nb" id="fxBtn" data-cmd="formula" title="Insérer une formule" data-ic="sigma" hidden></button>
       <button class="nb" id="modeBtn" data-cmd="mode" title="Lecture / édition" data-ic="book"></button>
       <button class="nb" id="moreBtn" data-cmd="more" title="Plus d'options" data-ic="more"></button>
     </header>
@@ -115,7 +123,8 @@ window.addEventListener('unhandledrejection',function(e){show('Erreur : '+(e.rea
 setTimeout(function(){if(!window.__neb)show('Le script de l’appli ne s’est pas lancé. Ferme l’appli complètement puis rouvre-la.');},5000);
 })();
 </script>
-<script src="pulse.js?v=10"></script>
-<script src="app.js?v=9"></script>
+<script src="pulse.js?v=11"></script>
+<script src="plus.js?v=1"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

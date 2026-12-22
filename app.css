@@ -235,3 +235,68 @@ a.tag{color:var(--link);background:var(--accent-soft);padding:0 7px;border-radiu
 .pill,.prop a,.bl a,.preview-md a{text-decoration:none}
 .prop a:hover,.preview-md a:hover{text-decoration:underline}
 
+
+/* formules */
+.fx-b{overflow-x:auto;overflow-y:hidden;margin:.8em 0;text-align:center}
+.fx-b .katex-display{margin:.2em 0}
+
+/* panneau : accueil, révision, corbeille, historique */
+.ribbon{overflow-y:auto;scrollbar-width:none}
+.ribbon::-webkit-scrollbar{display:none}
+.rb{flex:none}
+.panel{position:fixed;z-index:21;inset:0 0 0 calc(48px + var(--sal));overflow:auto;-webkit-overflow-scrolling:touch;background:rgba(5,5,8,.9);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.pn{max-width:1000px;margin:0 auto;padding:calc(28px + var(--sat)) 28px calc(60px + var(--sab))}
+.pn-h{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:18px}
+.pn-h h1{margin:0;font-size:30px;line-height:1.2;letter-spacing:-.02em;color:#f2f2f2}
+.pn-h p{margin:4px 0 0;color:var(--muted)}
+.pn-h .nb{flex:none;width:40px;height:40px}
+.pa{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.panel .btn{height:40px}
+.pa .btn,#capMic{display:inline-flex;align-items:center;gap:8px}
+.pa .btn svg.i,#capMic svg.i{width:16px;height:16px}
+.pg{columns:2 320px;column-gap:14px}
+.pc{background:var(--bg2);border:1px solid var(--border2);border-radius:12px;padding:16px;margin-bottom:14px}
+.pg .pc{break-inside:avoid}
+.pc h2{margin:0 0 8px;font-size:16px;color:#f0f0f0}
+.pc p{margin:.3em 0}
+.pn code{font:13.5px/1.5 "SF Mono",ui-monospace,Menlo,monospace;background:var(--code);padding:1px 5px;border-radius:4px}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:center;padding:8px;margin:0 -8px;border-radius:8px;cursor:pointer}
+.pr.still{cursor:default}
+.pr:not(.still):hover,.pr.on{background:var(--hover)}
+.pr b{font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pr small{grid-column:1;color:var(--muted);font-size:13px}
+.pr .btn{grid-column:2;grid-row:1/3}
+.pt{display:flex;gap:10px;padding:7px 0}
+.pt input,.po input{width:20px;height:20px;flex:none;margin:2px 0 0;accent-color:var(--accent)}
+.pt span{display:block}
+.pt a{color:var(--link);text-decoration:none}
+.pt small{color:var(--muted);font-size:13px;cursor:pointer}
+.po{display:flex;gap:10px;align-items:center;margin-top:20px;color:var(--muted);font-size:14px}
+.po input{margin:0}
+.pbar{height:4px;border-radius:2px;background:var(--border);overflow:hidden;margin-bottom:18px}
+.pbar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.fc{max-width:680px;margin:0 auto;min-height:220px;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:28px;background:var(--bg2);border:1px solid var(--border);border-radius:16px}
+.fc-q{font-size:21px;line-height:1.45;text-align:center;overflow-wrap:anywhere}
+.fc-a{border-top:1px solid var(--border);padding-top:14px;font-size:17px}
+.fc-b{display:flex;justify-content:center;gap:10px;margin:18px auto 0;max-width:680px}
+.panel .fc-b .btn{height:48px;flex:1;max-width:240px;font-size:16px}
+.fc-b .no{color:#ff8a90;border-color:rgba(251,70,76,.45)}
+.fc-n{text-align:center;margin-top:14px}
+.fc-n a{color:var(--link);text-decoration:none}
+.ph{display:grid;grid-template-columns:260px minmax(0,1fr);gap:14px;align-items:start}
+.ph .preview-md{font-size:15px}
+.dbox textarea{width:100%;border-radius:8px;border:1px solid var(--border);background:var(--bg3);padding:10px 12px;font-size:16px;line-height:1.5;outline:none;resize:vertical}
+.dbox textarea:focus{border-color:var(--accent)}
+#capMic{margin-top:8px}
+#capMic.rec{color:#ff8a90;border-color:var(--danger)}
+
+/* ligne du temps */
+.tline{position:absolute;left:18px;right:76px;bottom:calc(18px + var(--sab));display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:16px;background:rgba(10,10,12,.85);border:1px solid rgba(255,255,255,.09);pointer-events:auto}
+.tline>div{flex:1}
+.tline p{margin:0 0 4px;font-size:14px;font-variant-numeric:tabular-nums}
+.tline input{display:block;width:100%;height:24px;margin:0;accent-color:var(--accent)}
+.tline .hc{flex:none}
+@media (max-width:700px){
+  .pn{padding-left:16px;padding-right:16px}
+  .ph{grid-template-columns:minmax(0,1fr)}
+}
