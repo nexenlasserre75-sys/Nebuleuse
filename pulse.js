@@ -11,7 +11,7 @@ const eur = n => nf(n, Math.abs(n) < 100 ? 2 : 0) + ' €';
 const pad = n => String(n).padStart(2, '0');
 const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
 const jour = s => { const [y, m, d] = String(s).slice(0, 10).split('-').map(Number); return y ? new Date(y, m - 1, d).toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'}) : ''; };
-const store = {get(k, d) { try { return JSON.parse(localStorage.getItem('pulse-' + k)) ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem('pulse-' + k, JSON.stringify(v)); } catch (e) {} }};
+const store = {get(k, d) { try { return JSON.parse(localStorage.getItem('pulse-' + k)) ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem('pulse-' + k, JSON.stringify(v)); } catch (e) {} if (window.MindEtat) MindEtat.touch(k); }}; // MindEtat (app.js) sauvegarde dans le coffre
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 const I = {
@@ -439,5 +439,5 @@ function mark() { const n = window.__neb; if (n && n.refreshAll) n.refreshAll();
 // les autres outils de mind referment Pulse ; palette, synchro et réglages s'ouvrent par-dessus
 document.addEventListener('click', e => { const b = e.target.closest('.rb[data-cmd]'); if (b && root && !['pulse', 'palette', 'sync', 'settings'].includes(b.dataset.cmd)) close(); }, true);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && root && !$('#pxPop').hidden) { e.stopPropagation(); pop(''); } else if (e.key === 'Escape' && root && document.getElementById('modal').hidden && document.getElementById('dlg').hidden) { e.stopPropagation(); close(); } }, true);
-window.MindPulse = {open, close, toggle: () => root ? close() : open()};
+window.MindPulse = {open, close, refresh: () => { if (!root || !D || root.contains(document.activeElement) && document.activeElement.tagName === 'INPUT') return; const y = $('.px-main').scrollTop; render(); $('.px-main').scrollTop = y; }, toggle: () => root ? close() : open()};
 }
