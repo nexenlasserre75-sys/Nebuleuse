@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mind-connecteur",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  // Les deux secrets (GITHUB_TOKEN et CLE_MIND) se règlent dans Cloudflare, jamais ici.
+  "vars": { "DEPOT": "nexenlasserre75-sys/cofre", "BRANCHE": "main" },
+  "observability": { "enabled": false }
+}

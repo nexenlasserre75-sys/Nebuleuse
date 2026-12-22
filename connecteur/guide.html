@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brancher Mind à Claude</title>
+<style>
+  :root { color-scheme: light dark; --trait: light-dark(#d9d6cc, #45443f); --fond: light-dark(#fff, #262522); --lien: light-dark(#5a3fc0, #b9a8ff); }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 system-ui, sans-serif; background: light-dark(#faf9f5, #1a1917); color: light-dark(#1f1e1d, #f2f0e9); }
+  main { max-width: 42rem; margin: 0 auto; padding: 32px 18px 80px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 .4em; }
+  h2 { font-size: 1.15rem; margin: 2.2em 0 .4em; padding-top: 1.2em; border-top: 1px solid var(--trait); }
+  li { margin: .4em 0; }
+  a { color: var(--lien); }
+  .bouton { display: inline-block; font: inherit; font-weight: 600; min-height: 46px; padding: 9px 18px; border: 0; border-radius: 10px; background: #5a3fc0; color: #fff; text-decoration: none; cursor: pointer; }
+  .bouton:focus-visible, a:focus-visible { outline: 3px solid var(--lien); outline-offset: 3px; }
+  code, output { font-family: ui-monospace, monospace; font-size: .9em; overflow-wrap: anywhere; background: var(--fond); border: 1px solid var(--trait); border-radius: 6px; padding: 1px 6px; }
+  output { display: block; padding: 10px; margin: 12px 0; }
+  output:empty { display: none; }
+</style>
+</head>
+<body>
+<main>
+<h1>Brancher Mind à Claude</h1>
+<p>Quatre étapes, environ 10 minutes, gratuit. À la fin, Claude pourra chercher dans ton coffre et t’afficher tes notes, PDF et artefacts.</p>
+<p>Tu vas créer deux codes secrets. Garde-les dans l’app Notes le temps de l’installation, ne les envoie à personne et ne les écris jamais dans une conversation avec Claude.</p>
+
+<h2>1. Crée ta clé Mind</h2>
+<p>C’est le mot de passe entre Claude et ton coffre. Elle est fabriquée sur ton appareil et n’est envoyée nulle part.</p>
+<button class="bouton" id="creer">Créer et copier ma clé</button>
+<output id="cle" aria-live="polite"></output>
+<p>Colle-la dans Notes, sous le nom « clé Mind ».</p>
+
+<h2>2. Crée le jeton GitHub</h2>
+<p>Il autorise le connecteur à ouvrir ton dépôt <code>cofre</code>, et rien d’autre.</p>
+<p><a class="bouton" target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new?name=Connecteur+Mind&description=Acces+au+coffre+pour+Claude&expires_in=366&contents=write">Ouvrir la page GitHub</a></p>
+<ol>
+  <li>Dans <b>Repository access</b>, choisis <b>Only select repositories</b>, puis <b>cofre</b>.</li>
+  <li>Dans <b>Permissions</b>, vérifie que <b>Contents</b> est sur <b>Read and write</b>.</li>
+  <li>Touche <b>Generate token</b>, puis copie le jeton (il commence par <code>github_pat_</code>) dans Notes.</li>
+</ol>
+<p>Il est valable un an. Ensuite, il suffira d’en créer un nouveau.</p>
+
+<h2>3. Mets le connecteur en ligne</h2>
+<p>Cloudflare est l’hébergeur gratuit qui fait tourner le connecteur.</p>
+<p><a class="bouton" target="_blank" rel="noopener" href="https://deploy.workers.cloudflare.com/?url=https://github.com/nexenlasserre75-sys/Nebuleuse/tree/main/connecteur">Installer sur Cloudflare</a></p>
+<ol>
+  <li>Crée un compte gratuit ou connecte-toi, puis accepte la connexion à GitHub.</li>
+  <li>Si on te propose un dépôt privé, choisis-le. Garde les autres réglages tels quels.</li>
+  <li>Dans <code>GITHUB_TOKEN</code>, colle le jeton GitHub. Dans <code>CLE_MIND</code>, colle ta clé Mind.</li>
+  <li>Lance l’installation (bouton <b>Deploy</b>) et attends la fin, une à deux minutes.</li>
+  <li>Ouvre l’adresse affichée, qui finit par <code>.workers.dev</code>. Tu dois lire « ✅ Le connecteur Mind est prêt. »</li>
+</ol>
+
+<h2>4. Ajoute-le dans Claude</h2>
+<p><a class="bouton" target="_blank" rel="noopener" href="https://claude.ai/customize/connectors">Ouvrir les connecteurs Claude</a></p>
+<ol>
+  <li>Touche <b>Add</b>, puis <b>Add custom connector</b> (en français : ajouter un connecteur personnalisé).</li>
+  <li>Nom : <code>Mind</code>. Adresse : celle de l’étape 3, avec <code>/mcp</code> au bout, par exemple <code>https://mind-connecteur.ton-nom.workers.dev/mcp</code>.</li>
+  <li>Pour la connexion, choisis <b>API key</b>, colle ta clé Mind et prends l’envoi <b>Authorization: Bearer</b>.</li>
+  <li>Si tu ne vois pas <b>API key</b> : choisis <b>No sign-in</b>, ouvre <b>Request headers</b>, prends <code>authorization</code> et écris <code>Bearer</code>, un espace, puis ta clé.</li>
+  <li>Touche <b>Add</b>.</li>
+</ol>
+
+<h2>Essaie</h2>
+<p>Dans une nouvelle conversation, vérifie que Mind est activé (bouton <b>+</b>, puis <b>Connectors</b>) et demande : « Cherche mes notes de maths dans Mind et affiche-moi la fiche sur les limites. »</p>
+<p>Quand tout marche, efface les deux codes de Notes.</p>
+</main>
+<script>
+document.getElementById('creer').onclick = async () => {
+  const cle = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(32)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
+  document.getElementById('cle').textContent = cle;
+  try { await navigator.clipboard.writeText(cle); document.getElementById('creer').textContent = 'Clé copiée ✓'; } catch { document.getElementById('creer').textContent = 'Copie la clé ci-dessous'; }
+  document.getElementById('creer').disabled = true;
+};
+</script>
+</body>
+</html>
