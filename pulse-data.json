@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-22T06:55:00+01:00",
+ "maj": "2026-12-23T06:45:38+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
-  "La French Tech a levé plus de 12 milliards d’euros en 2026, un record : l’argent suit surtout l’IA, la santé et la défense.",
-  "Avant Noël, le seul vrai rendez-vous est l’inflation américaine demain : profite du calme pour tester ton idée auprès de cinq clients."
+  "La Banque centrale européenne rappelle qu’une cyberattaque peut bloquer les paiements : si tu vends, prévois un moyen d’encaisser en secours.",
+  "Les soldes d’hiver, qui démarrent le 6 janvier, dureront une semaine de plus : c’est le moment de préparer tes offres si tu as une boutique."
  ],
  "kpi": [
   {
@@ -406,6 +406,38 @@
  ],
  "levees": [
   [
+   "Desert Ant Labs",
+   21,
+   "M€",
+   "Logiciels et services en ligne",
+   "Pays-Bas",
+   "21 déc."
+  ],
+  [
+   "Trivore",
+   9,
+   "M€",
+   "Logiciels et services en ligne",
+   "Finlande",
+   "21 déc."
+  ],
+  [
+   "MoneyMoon",
+   6,
+   "M$",
+   "Startup de services financiers",
+   "Arabie saoudite",
+   "20 déc."
+  ],
+  [
+   "Epicure Robotics",
+   1,
+   "M$",
+   "Robotique pour l’agriculture et l’alimentation",
+   "Inde",
+   "21 déc."
+  ],
+  [
    "Airfield Bio",
    285,
    "M$",
@@ -422,36 +454,12 @@
    "17 déc."
   ],
   [
-   "Skillmatics",
-   65.2,
-   "M$",
-   "Jeux et jouets éducatifs",
-   "Inde",
-   "12-18 déc."
-  ],
-  [
-   "Constl",
-   60,
-   "M$",
-   "Infrastructures numériques",
-   "",
-   "12-18 déc."
-  ],
-  [
    "Avla",
    47,
    "M$",
    "Assurance pour les entreprises",
    "Chili",
    "17 déc."
-  ],
-  [
-   "Prozo",
-   35.7,
-   "M$",
-   "Logistique pour les marques",
-   "Inde",
-   "12-18 déc."
   ],
   [
    "Kira",
@@ -462,38 +470,30 @@
    "17 déc."
   ],
   [
-   "Country Delight",
-   25,
-   "M$",
-   "Lait et courses livrés à domicile",
-   "Inde",
-   "12-18 déc."
-  ],
-  [
    "Vertical",
    15,
    "M$",
    "IA pour concevoir et simuler des pièces",
    "Royaume-Uni",
    "17 déc."
-  ],
-  [
-   "VyomIC",
-   11.5,
-   "M$",
-   "Technologies spatiales",
-   "Inde",
-   "12-18 déc."
   ]
  ],
  "leveesFr": [
   [
    "Calcore",
-   36.3,
-   "M$",
+   31,
+   "M€",
    "Centres de données pour l’IA",
    "France",
    "15 déc."
+  ],
+  [
+   "Matys",
+   2.8,
+   "M€",
+   "Analyse de données par IA",
+   "France",
+   "14-20 déc."
   ],
   [
    "White Circle",
@@ -526,17 +526,27 @@
    "Reconnaissance vocale pour agents IA",
    "France",
    "14 déc."
-  ],
-  [
-   "Scialytics",
-   5,
-   "M€",
-   "IA qui analyse les vidéos chirurgicales",
-   "France",
-   "14 déc."
   ]
  ],
  "actus": [
+  [
+   "Cyberattaques : la BCE conseille de garder un peu d’argent liquide chez soi",
+   "Europe 1",
+   "22 déc., 21:32",
+   "https://www.europe1.fr/economie/cyberattaques-pourquoi-la-banque-centrale-europeenne-conseille-de-garder-de-largent-liquide-chez-soi-1262900"
+  ],
+  [
+   "Commerce : les soldes d’hiver 2027 prolongés d’une semaine pour aider les boutiques",
+   "Europe 1",
+   "21 déc., 19:30",
+   "https://www.europe1.fr/economie/soldes-dhiver-2027-le-premier-ministre-sebastien-lecornu-annonce-une-prolongation-dune-semaine-1262546"
+  ],
+  [
+   "Taxe foncière : beaucoup d’avis seraient erronés, avec jusqu’à 260 € à récupérer",
+   "Journal du Net",
+   "22 déc.",
+   "https://www.journaldunet.com/patrimoine/finances-personnelles/1560687-hf1-erreur-taxe-fonciere-proprietaires/"
+  ],
   [
    "French Tech : plus de 12 Md€ levés en 2026, un record en hausse de 57 % sur un an",
    "Europe 1",
@@ -560,32 +570,9 @@
    "Échos Plus",
    "19 déc.",
    "https://echosplus.com/2026/12/19/rachat-de-sfr-bouygues-free-et-orange-signent-un-accord-a-2035-milliards-deuros/"
-  ],
-  [
-   "Mistral AI présente deux modèles d’IA ouverts développés avec Nvidia",
-   "Journal du Net",
-   "18 déc.",
-   "https://www.journaldunet.com/intelligence-artificielle/1560651-mistral-ai-devoile-deux-modeles-d-intelligence-artificielle-a-poids-ouverts-avec-nvidia/"
-  ],
-  [
-   "Commerce : Amazon se met à livrer des produits frais en Île-de-France",
-   "Journal du Net",
-   "18 déc.",
-   "https://www.journaldunet.com/retail/1560653-amazon-lance-la-livraison-de-produits-frais-en-ile-de-france/"
-  ],
-  [
-   "Finances publiques : la dette française grimpe à 119,6 % du PIB au troisième trimestre",
-   "Journal du Net",
-   "18 déc.",
-   "https://www.journaldunet.com/business/action-publique/1560677-la-dette-publique-francaise-atteint-119-6-du-pib-au-troisieme-trimestre-2026/"
   ]
  ],
  "agenda": [
-  [
-   "2026-12-22",
-   "16:00",
-   "États-Unis : moral des consommateurs (Conference Board)"
-  ],
   [
    "2026-12-23",
    "14:30",
@@ -1252,5 +1239,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "TechStartups (17 et 18 déc.) et YourStory (12 au 18 déc.)"
+ "leveesSrc": "Fundup (19 au 21 déc.) et TechStartups (17 déc.)"
 }
