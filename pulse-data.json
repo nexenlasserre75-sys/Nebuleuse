@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-24T06:45:40+01:00",
+ "maj": "2026-12-25T06:45:23+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
-  "Les Français ont encore retiré près de 590 millions d’euros du Livret A en novembre : les ménages surveillent leur budget, alors ton offre doit montrer clairement ce qu’elle fait gagner.",
-  "Une garantie contre les émeutes entre en vigueur le 1er janvier : si tu ouvres une boutique ou un local, relis ce que couvre ton assurance."
+  "Washington et Pékin prolongent de six mois leur trêve commerciale : si tu comptes importer ou vendre à l’étranger, tes prix deviennent un peu plus prévisibles.",
+  "Le géant allemand SAP rachète la start-up française Pigment : un outil précis pour les entreprises peut finir racheté par un grand groupe."
  ],
  "kpi": [
   {
@@ -406,6 +406,22 @@
  ],
  "levees": [
   [
+   "Pickle",
+   73,
+   "M$",
+   "Assistant IA qui retient ton contexte",
+   "États-Unis",
+   "22 déc."
+  ],
+  [
+   "XIOS/3",
+   12.8,
+   "M$",
+   "Faire tourner les applis IA sur l’appareil",
+   "Suède",
+   "22 déc."
+  ],
+  [
    "Ramp",
    3000,
    "M$",
@@ -438,52 +454,36 @@
    "13-19 déc."
   ],
   [
-   "Goodfire",
-   200,
+   "Crux",
+   100,
    "M$",
-   "Outils pour comprendre les modèles d’IA",
+   "Financer les projets d’énergie propre",
    "États-Unis",
    "13-19 déc."
   ],
   [
-   "Aurascape",
-   55,
+   "NetBox Labs",
+   85,
    "M$",
-   "Sécuriser l’IA des entreprises",
+   "Logiciel de gestion des réseaux informatiques",
    "États-Unis",
    "13-19 déc."
   ],
   [
-   "Coinflow Labs",
-   42,
+   "Westmag",
+   80,
    "M$",
-   "Paiements entre crypto et banques",
+   "Moteurs pour robots et drones",
    "États-Unis",
    "13-19 déc."
   ],
   [
-   "Elephas",
-   40,
+   "Ellipsis Health",
+   70,
    "M$",
-   "IA pour aider à soigner les cancers",
+   "IA pour le suivi des patients",
    "États-Unis",
    "13-19 déc."
-  ],
-  [
-   "Desert Ant Labs",
-   21,
-   "M€",
-   "Logiciels et services en ligne",
-   "Pays-Bas",
-   "21 déc."
-  ],
-  [
-   "Trivore",
-   9,
-   "M€",
-   "Logiciels et services en ligne",
-   "Finlande",
-   "21 déc."
   ]
  ],
  "leveesFr": [
@@ -538,40 +538,40 @@
  ],
  "actus": [
   [
+   "Wall Street termine en hausse la veille de Noël, portée par Meta et Alphabet",
+   "Reuters (Spokesman-Review)",
+   "24 déc., 20:57",
+   "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+  ],
+  [
+   "Commerce : les États-Unis et la Chine prolongent leur trêve de six mois",
+   "Unusual Whales",
+   "24 déc.",
+   "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
+  ],
+  [
+   "Logiciels : l’allemand SAP rachète la start-up française Pigment",
+   "StartupHub",
+   "22 déc.",
+   "https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-22-2026.md"
+  ],
+  [
+   "Doctolib : la famille Saadé entre au capital avec une part minoritaire",
+   "Les Pépites Tech",
+   "21 déc.",
+   "https://lespepitestech.com/blog/2026/12/21/338-millions-deuros-leves-par-les-startups-francaises-semaine-51-2026"
+  ],
+  [
    "Livret A : près de 590 M€ retirés en novembre, les épargnants continuent de partir",
    "Europe 1",
    "23 déc., 09:40",
    "https://www.europe1.fr/economie/la-fuite-des-depots-sur-le-livret-a-sest-poursuivie-en-novembre-1263107"
   ],
   [
-   "Budget 2027 : l’État gèle davantage de dépenses en attendant la présidentielle",
-   "Europe 1",
-   "23 déc.",
-   "https://www.europe1.fr/economie/budget-2027-le-gouvernement-renforce-le-gel-de-credits-avant-la-presidentielle-1263185"
-  ],
-  [
    "Assurance : une garantie contre les émeutes s’appliquera dès le 1er janvier 2027",
    "Europe 1",
    "23 déc.",
    "https://www.europe1.fr/economie/assurance-la-garantie-emeutes-entrera-en-vigueur-le-1er-janvier-2027-1263203"
-  ],
-  [
-   "Bourse : le CAC 40 et les places européennes espèrent une hausse avant Noël",
-   "Option Finance",
-   "22 déc.",
-   "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-22-le-cac-40-et-leurope-revent-dun-rallye-de-noel.html"
-  ],
-  [
-   "Cyberattaques : la BCE conseille de garder un peu d’argent liquide chez soi",
-   "Europe 1",
-   "22 déc., 21:32",
-   "https://www.europe1.fr/economie/cyberattaques-pourquoi-la-banque-centrale-europeenne-conseille-de-garder-de-largent-liquide-chez-soi-1262900"
-  ],
-  [
-   "Taxe foncière : beaucoup d’avis seraient erronés, avec jusqu’à 260 € à récupérer",
-   "Journal du Net",
-   "22 déc.",
-   "https://www.journaldunet.com/patrimoine/finances-personnelles/1560687-hf1-erreur-taxe-fonciere-proprietaires/"
   ]
  ],
  "agenda": [
@@ -1246,5 +1246,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "AlleyWatch (13 au 19 déc.) et Fundup (21 déc.)"
+ "leveesSrc": "StartupHub (22 déc.) et AlleyWatch (13 au 19 déc.)"
 }
