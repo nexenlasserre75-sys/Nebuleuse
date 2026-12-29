@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-28T06:45:00+01:00",
+ "maj": "2026-12-29T06:44:58+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
-  "Les voitures électriques ont pris près d’une immatriculation sur deux en France en 2026 : recharge, entretien et services autour de l’électrique sont des pistes à creuser.",
-  "Les Bourses abordent prudemment la dernière semaine de l’année : pour te lancer, vise un service qui rapporte vite plutôt qu’une grosse levée."
+  "Le Nasdaq et le S&P 500 ont reculé lundi : quand les marchés hésitent, mieux vaut un projet qui trouve vite ses premiers clients.",
+  "Six jeunes pousses américaines ont levé 279,5 millions de dollars la semaine de Noël, dont 105 pour Apkudo, qui aide à gérer et recycler les appareils : le reconditionnement reste une vraie piste."
  ],
  "kpi": [
   {
@@ -462,28 +462,28 @@
    "22 déc."
   ],
   [
-   "Ramp",
-   3000,
+   "Apkudo",
+   105,
    "M$",
-   "Gestion des dépenses des entreprises",
+   "Gestion et recyclage d’appareils connectés",
    "États-Unis",
-   "13-19 déc."
+   "sem. au 26 déc."
   ],
   [
-   "Physical Intelligence",
-   1500,
+   "Plaud",
+   73,
    "M$",
-   "IA pour faire agir les robots",
+   "Appareils d’IA pour les professionnels",
    "États-Unis",
-   "13-19 déc."
+   "sem. au 26 déc."
   ],
   [
-   "Cyera",
-   1000,
+   "The Snow League",
+   20,
    "M$",
-   "Protection des données par IA",
+   "Ligue de compétitions de snowboard",
    "États-Unis",
-   "13-19 déc."
+   "sem. au 26 déc."
   ]
  ],
  "leveesFr": [
@@ -538,6 +538,12 @@
  ],
  "actus": [
   [
+   "Wall Street : Nasdaq et S&P 500 en baisse, l’attaque à Cuba refroidit les marchés",
+   "Virginia Business (Reuters)",
+   "28 déc.",
+   "https://virginiabusiness.com/nasdaq-sp-500-end-lower-as-cuba-attack-dampens-risk-appetite/"
+  ],
+  [
    "Wall Street : contrats à terme en léger recul avant la dernière semaine de cotation de 2026",
    "CNBC",
    "27 déc.",
@@ -572,12 +578,6 @@
    "Journal des Startups",
    "25 déc.",
    "https://journaldesstartups.fr/articles/levees-fonds-semaine-51-2026-33-millions-calcore-pepites-tech/"
-  ],
-  [
-   "Commerce : les États-Unis et la Chine prolongent leur trêve de six mois",
-   "Unusual Whales",
-   "24 déc.",
-   "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
   ]
  ],
  "agenda": [
@@ -1247,5 +1247,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "ProjectStartups (22 déc.), StartupCorners (24 déc.), StartupHub (22 déc.) et AlleyWatch (13 au 19 déc.)"
+ "leveesSrc": "ProjectStartups (22 déc.), StartupCorners (24 déc.), StartupHub (22 déc.) et AlleyWatch via Archyde (semaine au 26 déc.)"
 }
