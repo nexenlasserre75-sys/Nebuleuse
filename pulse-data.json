@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-30T06:50:00+01:00",
+ "maj": "2026-12-31T06:45:00+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
-  "Robbyant, la société de robots née chez Ant Group, a levé 840 millions de dollars : la robotique attire l’argent, et il faudra des mains pour installer et entretenir ces machines.",
-  "Wall Street a fini lundi en léger recul, freinée par les fabricants de puces : quand les marchés hésitent, mieux vaut un projet qui trouve vite ses premiers clients."
+  "Les start-up françaises ont levé 12,1 milliards d’euros en 2026, mais un tiers est allé à Mistral AI et AMI Labs : pour les autres, l’argent reste rare, alors vise vite des clients qui paient.",
+  "À Wall Street, le S&P 500 a reculé trois jours de suite avant la fin d’année : les marchés hésitent, mais un petit projet dépend d’abord de ses clients."
  ],
  "kpi": [
   {
@@ -414,14 +414,6 @@
    "29 déc."
   ],
   [
-   "Airfield Bio",
-   285,
-   "M$",
-   "Médicaments contre les maladies respiratoires",
-   "États-Unis",
-   "17 déc."
-  ],
-  [
    "Apkudo",
    105,
    "M$",
@@ -484,6 +476,14 @@
    "Fabrication de mains bioniques",
    "Italie",
    "24 déc."
+  ],
+  [
+   "MotorK",
+   4.6,
+   "M€",
+   "Logiciels d’IA pour concessionnaires auto",
+   "Italie",
+   "30 déc."
   ]
  ],
  "leveesFr": [
@@ -538,6 +538,30 @@
  ],
  "actus": [
   [
+   "Wall Street : le S&P 500 recule pour la troisième séance d’affilée avant la fin d’année",
+   "StockTitan",
+   "30 déc.",
+   "https://stocktitan.net/articles/stock-market-today-live-december-30-2026"
+  ],
+  [
+   "Grèce : les jeunes pousses tech ont levé près de 481 M$ en 2026, plus du double d’un an",
+   "Greek Reporter",
+   "30 déc.",
+   "https://greekreporter.com/2026/12/30/greek-startup-funding-fewer-deals"
+  ],
+  [
+   "Floride du Sud : les dix plus grosses levées de fonds de start-up de l’année 2026",
+   "South Florida Business Journal",
+   "30 déc.",
+   "https://bizjournals.com/southflorida/news/2026/12/30/10-biggest-startup-raises-of-2026-miami.html"
+  ],
+  [
+   "French Tech : 12,1 milliards d’euros levés en 2026, dont un tiers par Mistral AI et AMI Labs",
+   "Journal des Startups",
+   "25 déc.",
+   "https://journaldesstartups.fr/articles/french-tech-2026-12-1-milliards-leves-mistral-ai-ami-labs-un-tiers/"
+  ],
+  [
    "Robbyant, la filiale robotique née chez Ant Group, lève environ 840 millions de dollars",
    "Reuters",
    "29 déc.",
@@ -548,36 +572,6 @@
    "Reuters",
    "28 déc.",
    "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
-  ],
-  [
-   "Wall Street finit en léger recul, freinée par les puces ; le pétrole et l’or reculent",
-   "Finviz (Schaeffer’s)",
-   "28 déc.",
-   "https://finviz.com/news/436643/santa-claus-rally-slowed-by-chip-headwinds-cuba-strike"
-  ],
-  [
-   "OpenAI ajoute des aperçus d’applis iPhone et iPad à son outil de code Codex Cloud",
-   "9to5Mac",
-   "28 déc.",
-   "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
-  ],
-  [
-   "Défense : les jeunes pousses craignent fermetures et rachats à cause des règles d’achat",
-   "Politico",
-   "27 déc.",
-   "https://www.politico.com/news/2026/12/27/defense-industry-fears-01227551"
-  ],
-  [
-   "Cyberattaque : le grand éditeur scientifique Springer Nature coupe ses systèmes",
-   "Forbes",
-   "26 déc.",
-   "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/"
-  ],
-  [
-   "Essence chère : des salariés changent d’emploi ou refusent des postes trop éloignés",
-   "Le Monde",
-   "26 déc.",
-   "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
   ]
  ],
  "agenda": [
@@ -1247,5 +1241,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "Reuters via Techmeme (29 déc.), ProjectStartups (17 au 24 déc.) et AlleyWatch via Archyde (semaine au 26 déc.)"
+ "leveesSrc": "Reuters via Techmeme (29 déc.), ProjectStartups (21 au 24 déc.), AlleyWatch via Archyde (semaine au 26 déc.) et StartupCorners (30 déc.)"
 }
