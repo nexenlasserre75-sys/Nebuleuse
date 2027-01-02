@@ -1,10 +1,10 @@
 {
- "maj": "2027-01-01T06:45:29+01:00",
+ "maj": "2027-01-02T06:45:23+01:00",
  "titre": "+12,1 % d’entreprises créées en France en un an",
  "brief": [
   "La France a compté 113 082 créations en octobre, en repli de 4,5 % sur un mois, mais plus de 1,1 million depuis janvier.",
-  "Wall Street a fini 2026 en recul et le pétrole a bondi de près de 6 % le dernier jour : l’énergie peut coûter plus cher cette année, alors garde tes coûts fixes bas.",
-  "Aux États-Unis, la Fed laisse entrevoir des hausses de taux en 2027 : emprunter coûtera plus cher, donc un projet qui trouve vite des clients payants part avec un avantage."
+  "Les jeunes pousses américaines ont levé environ 618 milliards de dollars en 2026, dont 80 % pour l’IA : hors IA, c’est par les premières ventes qu’il faudra convaincre.",
+  "Les États-Unis taxent désormais à 35 % les voitures canadiennes et à 15 % le cuivre importé : si tu vends du matériel, regarde d’où viennent tes pièces."
  ],
  "kpi": [
   {
@@ -406,6 +406,22 @@
  ],
  "levees": [
   [
+   "Tradomate",
+   2.5,
+   "M$",
+   "Plateforme de courtage en Bourse",
+   "Inde",
+   "1 janv."
+  ],
+  [
+   "Drivers4Me",
+   2,
+   "M$",
+   "Réservation de chauffeurs en ligne",
+   "Inde",
+   "1 janv."
+  ],
+  [
    "Robbyant",
    840,
    "M$",
@@ -414,28 +430,12 @@
    "29 déc."
   ],
   [
-   "Apkudo",
-   105,
-   "M$",
-   "Gestion et recyclage d’appareils connectés",
-   "États-Unis",
-   "sem. au 26 déc."
-  ],
-  [
    "Plaud",
    73,
    "M$",
    "Appareils d’IA pour les professionnels",
    "États-Unis",
    "sem. au 26 déc."
-  ],
-  [
-   "Mujin",
-   70,
-   "M$",
-   "Logiciels pour piloter les robots",
-   "Japon",
-   "22 déc."
   ],
   [
    "Elephantech",
@@ -538,59 +538,43 @@
  ],
  "actus": [
   [
+   "États-Unis : l’IA a capté 80 % des 618,5 Md$ levés par les startups en 2026, un record",
+   "EconoTimes",
+   "2 janv., 01:30",
+   "https://econotimes.com/AI-Companies-Receive-80-of-Record-U-S-Startup-Funding-in-2026-1791431"
+  ],
+  [
+   "Washington relève à 35 % les droits de douane sur les voitures et pièces auto canadiennes",
+   "NPR",
+   "31 déc.",
+   "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+  ],
+  [
+   "Par peur d’une cyberattaque, le fisc met son site hors ligne jusqu’au début janvier",
+   "Selectra",
+   "31 déc.",
+   "https://selectra.info/telecom/actualites/marche/site-impots-2026-ferme-4-janvier-cyberattaques"
+  ],
+  [
+   "La Lituanie prend la présidence du Conseil de l’UE : défense, Ukraine et compétitivité en tête",
+   "Ministère lituanien des Finances",
+   "1 janv.",
+   "https://finmin.lrv.lt/en/news/lithuania-takes-over-the-ecofin-on-1-january-2027-focus-on-ukraine-european-security-defence-and-competitiveness-mw3Q"
+  ],
+  [
+   "L’indien Tradomate lève 2,5 M$ pour bâtir son activité de courtage en Bourse",
+   "Inc42",
+   "1 janv.",
+   "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/"
+  ],
+  [
    "Dernière séance de 2026 : Wall Street recule et le baril de Brent grimpe vers 90 $",
    "AP via Post-Gazette",
    "31 déc., 17:29",
    "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
-  ],
-  [
-   "Le S&P 500 aligne un quatrième mois de baisse d’affilée",
-   "StockTitan",
-   "31 déc.",
-   "https://stocktitan.net/articles/stock-market-today-live-december-31-2026"
-  ],
-  [
-   "Bourses asiatiques fermées pour le Nouvel An, reprise des cotations la semaine prochaine",
-   "U.S. News (AP)",
-   "31 déc.",
-   "https://www.usnews.com/news/business/articles/2026-12-31/markets-are-closed-in-asia-set-to-reopen-next-week-for-the-new-year"
-  ],
-  [
-   "Le japonais Elephantech lève 68,6 M$ pour ses cartes électroniques destinées à l’IA",
-   "Parsers VC",
-   "29 déc.",
-   "https://parsers.vc/news/261229-elephantech-secures-68-million-to-eliminate/"
-  ],
-  [
-   "Autriche : les jeunes pousses tech ont levé 566 M€ en 2026, plus du double d’un an",
-   "Parsers VC",
-   "29 déc.",
-   "https://parsers.vc/news/261229-austrian-tech-capital-surges-to-600-million/"
-  ],
-  [
-   "ArcLight et la Caroline du Nord rachètent 65 % de trois centrales hydro, avec un contrat Google",
-   "Parsers VC",
-   "29 déc.",
-   "https://parsers.vc/news/261229-arclight-and-north-carolina-acquire/"
-  ],
-  [
-   "Robbyant, la filiale robotique née chez Ant Group, lève environ 840 millions de dollars",
-   "Reuters",
-   "29 déc.",
-   "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
   ]
  ],
  "agenda": [
-  [
-   "2027-01-01",
-   "",
-   "Assurance : la garantie émeutes entre en vigueur"
-  ],
-  [
-   "2027-01-01",
-   "",
-   "États-Unis : droits de douane de 15 % sur le cuivre raffiné"
-  ],
   [
    "2027-01-13",
    "",
@@ -1252,5 +1236,5 @@
    "Demande au club quel papier lui fait perdre du temps."
   ]
  ],
- "leveesSrc": "Parsers VC (29 déc.), Reuters via Techmeme (29 déc.), ProjectStartups (22 au 24 déc.), AlleyWatch via Archyde (semaine au 26 déc.) et StartupCorners (30 déc.)"
+ "leveesSrc": "CEO Dekho et Inc42 (1er janv.), Parsers VC et Reuters (29 déc.), ProjectStartups (24 déc.), AlleyWatch (semaine au 26 déc.) et StartupCorners (30 déc.)"
 }
